@@ -1,0 +1,450 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Frontend UI &amp; Legacy Integration | NAVHYN Case</title>
+  <meta name="description" content="Case study: How NAVHYN Digital built a custom frontend UI for daily workflows and integrated it directly with existing client software.">
+  <link rel="canonical" href="https://www.navhyn.com/screens/digital-use-cases/UseCaseCustomUiIntegration.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.navhyn.com/screens/digital-use-cases/UseCaseCustomUiIntegration.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="NAVHYN Digital">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Custom Frontend UI &amp; Legacy Integration | NAVHYN Case">
+  <meta property="og:description" content="Case study: How NAVHYN Digital built a custom frontend UI for daily workflows and integrated it directly with existing client software.">
+  <meta property="og:url" content="https://www.navhyn.com/screens/digital-use-cases/UseCaseCustomUiIntegration.html">
+  <meta property="og:image" content="https://www.navhyn.com/images/hero_cross_border_office.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Custom Frontend UI &amp; Legacy Integration | NAVHYN Case">
+  <meta name="twitter:description" content="Case study: How NAVHYN Digital built a custom frontend UI for daily workflows and integrated it directly with existing client software.">
+  <meta name="twitter:image" content="https://www.navhyn.com/images/hero_cross_border_office.jpg">
+  <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@type":  "TechArticle",
+    "headline":  "Custom Frontend UI \u0026 Legacy Integration",
+    "description":  "Case study: How NAVHYN Digital built a custom frontend UI for daily workflows and integrated it directly with existing client software.",
+    "datePublished":  "2026-12-16",
+    "author":  {
+                   "name":  "NAVHYN Digital",
+                   "@type":  "Organization"
+               },
+    "publisher":  {
+                      "name":  "NAVHYN Digital",
+                      "logo":  {
+                                   "@type":  "ImageObject",
+                                   "url":  "https://www.navhyn.com/uploads/navhyn-digital_transparent-background-7517e6.png"
+                               },
+                      "@type":  "Organization"
+                  },
+    "mainEntityOfPage":  "https://www.navhyn.com/screens/digital-use-cases/UseCaseCustomUiIntegration.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@type":  "BreadcrumbList",
+    "itemListElement":  [
+                            {
+                                "position":  1,
+                                "name":  "NAVHYN",
+                                "item":  "https://www.navhyn.com/",
+                                "@type":  "ListItem"
+                            },
+                            {
+                                "position":  2,
+                                "name":  "Use Cases",
+                                "item":  "https://www.navhyn.com/screens/digital-use-cases/DigitalUseCases.html",
+                                "@type":  "ListItem"
+                            },
+                            {
+                                "position":  3,
+                                "name":  "Custom Frontend UI \u0026 Legacy Integration",
+                                "item":  "https://www.navhyn.com/screens/digital-use-cases/UseCaseCustomUiIntegration.html",
+                                "@type":  "ListItem"
+                            }
+                        ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do we have to replace our existing software to get a better user interface?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. NAVHYN Digital builds a custom frontend UI layer tailored to daily operations and integrates it directly with your existing backend software via secure APIs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How are permissions and data consistency maintained between the new UI and legacy software?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The integration bridge enforces role-based access control, schema validation, and idempotent real-time API synchronization so your existing software remains the single source of truth."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="../../assets/navhyn.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=Ubuntu:wght@400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+</head>
+<body class="theme-digital bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-mono text-label-sm text-dark-secondary uppercase tracking-wider">NAVHYN DIGITAL · USE CASE 01</span>
+        <nav aria-label="Country hubs" class="hidden sm:flex items-center gap-gutter-sm">
+          <a href="../canada-home/CanadaHome.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Canada</a>
+          <span class="text-dark-outline" aria-hidden="true">/</span>
+          <a href="../france-home/FranceHome.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">France</a>
+          <span class="text-dark-outline" aria-hidden="true">/</span>
+          <a href="../switzerland-home/SwitzerlandHome.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Switzerland</a>
+          <span class="text-dark-outline" aria-hidden="true">/</span>
+          <a href="../usa-home/UsaHome.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">USA</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <a href="./DigitalUseCases.html" class="font-mono text-label-sm text-dark-tertiary hover:text-dark-on-surface transition-colors inline-flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_back</span>
+          <span data-i18n="allCases">All Use Cases</span>
+        </a>
+        <div class="flex items-center gap-1" role="group" aria-label="Language switcher">
+          <button id="btn-lang-en" type="button" onclick="setLang(&#39;en&#39;)" class="px-2 py-0.5 rounded-sm font-mono text-label-sm bg-dark-secondary text-dark-on-secondary font-bold transition-colors">EN</button>
+          <button id="btn-lang-fr" type="button" onclick="setLang(&#39;fr&#39;)" class="px-2 py-0.5 rounded-sm font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">FR</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-40">
+    <div class="max-w-[1240px] mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../canada-home/CanadaHome.html#services" class="flex items-center shrink-0">
+        <img src="../../assets/img/navhyn-digital.png" alt="NAVHYN Digital" class="h-10 w-auto object-contain" decoding="async" width="480" height="142">
+      </a>
+      <nav aria-label="Digital services navigation" class="hidden lg:flex items-center gap-gutter-md">
+        <a href="../digital-service-software/DigitalServiceSoftware.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors" data-i18n="navSoftware">Custom Software</a>
+        <a href="../digital-service-mobile/DigitalServiceMobile.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors" data-i18n="navMobile">Mobile Apps</a>
+        <a href="../digital-service-web-ux/DigitalServiceWebUx.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors" data-i18n="navWeb">Web &amp; UI/UX</a>
+        <a href="../digital-service-marketing-seo/DigitalServiceMarketingSeo.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors" data-i18n="navMarketing">Marketing &amp; SEO</a>
+        <a href="../digital-service-api-integration/DigitalServiceApiIntegration.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors" data-i18n="navApi">API Integration</a>
+        <a href="../digital-service-it-consulting/DigitalServiceItConsulting.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors" data-i18n="navIt">IT Consulting</a>
+        <a href="./DigitalUseCases.html" class="font-body text-label-lg text-light-secondary font-medium underline underline-offset-4" data-i18n="navUseCases">Use Cases</a>
+      </nav>
+      <a href="../contact/Contact.html?service=digital-use-cases" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary font-body font-medium hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" data-i18n="navCta">Scope your build</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero -->
+    <section class="bg-light-surface py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center px-gutter-sm py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm uppercase tracking-wider" data-i18n="heroBadge">USE CASE 01 · WEB UI/UX &amp; API INTEGRATION</span>
+          </div>
+          <h1 class="font-display text-display-lg text-light-primary text-balance" data-design-text-token="display-lg" data-i18n="heroTitle">
+            Custom Frontend UI Integrated with Existing Client Software
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg" data-i18n="heroBody">
+            When an organization&#39;s existing software did not match their day-to-day operational usage, NAVHYN Digital engineered a tailored frontend UI around their exact workflows and integrated it directly with their core system.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="../contact/Contact.html?service=digital-use-cases" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-body font-medium hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" data-i18n="heroBtn1">Discuss a similar solution</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="./DigitalUseCases.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body font-medium hover:border-light-secondary hover:text-light-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-lg" data-i18n="allCases">All Use Cases</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-dark-surface text-dark-on-surface border border-dark-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+              <span class="font-mono text-label-sm text-dark-secondary uppercase tracking-wider" data-i18n="archEyebrow">ARCHITECTURE FLOW</span>
+              <span class="font-mono text-label-sm text-dark-tertiary" data-i18n="archTag">CASE 01</span>
+            </div>
+            <div class="flex flex-col gap-gutter-md">
+              <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-dark-secondary text-[20px] mt-0.5" aria-hidden="true">web</span>
+                <div>
+                  <span class="font-mono text-label-sm text-dark-secondary block" data-i18n="l1Title">LAYER 1 · CUSTOM FRONTEND UI</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-i18n="l1Desc">Role-specific screens built around daily operational tasks.</p>
+                </div>
+              </div>
+              <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-dark-secondary text-[20px] mt-0.5" aria-hidden="true">sync_alt</span>
+                <div>
+                  <span class="font-mono text-label-sm text-dark-secondary block" data-i18n="l2Title">LAYER 2 · INTEGRATION BRIDGE</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-i18n="l2Desc">Secure API connectors, validation rules, and real-time sync.</p>
+                </div>
+              </div>
+              <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-dark-secondary text-[20px] mt-0.5" aria-hidden="true">dns</span>
+                <div>
+                  <span class="font-mono text-label-sm text-dark-secondary block" data-i18n="l3Title">LAYER 3 · EXISTING CLIENT SOFTWARE</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant" data-i18n="l3Desc">Preserved business data, licensing, and core backend workflows.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Case Study Details -->
+    <section class="bg-light-surface-container-low py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary" data-i18n="c1Eyebrow">01 / The Challenge</span>
+          <h2 class="font-title text-title-lg text-light-on-surface" data-i18n="c1Title">Software Not Adapted to Day-to-Day Usage</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="c1Body">
+            The client was already using a core software platform for their operations, but its native interface was rigid and not adapted to their day-to-day workflows. Teams had to navigate cluttered screens, perform repetitive manual steps, and work around an experience that slowed down daily execution.
+          </p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary" data-i18n="c2Eyebrow">02 / Client Requirements</span>
+          <h2 class="font-title text-title-lg text-light-on-surface" data-i18n="c2Title">A UI Tailored to How Teams Actually Work</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="c2Body">
+            The client wanted a clean, intuitive interface built around their daily operational sequence—preserving all underlying business records and licensing in their existing software without forcing a disruptive platform migration.
+          </p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary" data-i18n="c3Eyebrow">03 / The Solution</span>
+          <h2 class="font-title text-title-lg text-light-on-surface" data-i18n="c3Title">Bespoke Frontend UI + Real-Time Software Integration</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="c3Body">
+            NAVHYN Digital designed and engineered a custom frontend UI shaped strictly around the client&#39;s operational requirements, then integrated it directly with their existing software via secure APIs so data, permissions, and updates stayed synchronized in real time.
+          </p>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary" data-i18n="c4Eyebrow">04 / Business Outcome</span>
+          <h2 class="font-title text-title-lg text-light-on-surface" data-i18n="c4Title">Zero Core Disruption &amp; Faster Daily Adoption</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="c4Body">
+            Staff gained a purpose-built interface with fewer clicks and faster task completion, while the existing software remained the single source of truth—delivering immediate usability gains without replacing core infrastructure.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Operational Impact & FAQ -->
+    <section class="bg-light-surface-container-low py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-prose">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary">Impact &amp; Governance</span>
+          <h2 class="font-headline text-headline-lg text-light-primary text-balance">Before vs. After Custom Frontend UI Integration</h2>
+        </div>
+        <div class="overflow-x-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-lg">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-dark-surface text-dark-on-surface">
+                <th class="p-gutter-md font-mono text-label-sm uppercase">Workflow Dimension</th>
+                <th class="p-gutter-md font-mono text-label-sm uppercase">Before (Rigid Native UI)</th>
+                <th class="p-gutter-md font-mono text-label-sm uppercase">After (NAVHYN Custom Frontend)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline/20 font-body text-body-md text-light-on-surface-variant">
+              <tr>
+                <td class="p-gutter-md font-bold text-light-primary">Daily Task Execution</td>
+                <td class="p-gutter-md">Multi-screen switching and repetitive manual entries</td>
+                <td class="p-gutter-md">Role-specific single-screen workflows with smart defaults</td>
+              </tr>
+              <tr>
+                <td class="p-gutter-md font-bold text-light-primary">Core Software Licensing</td>
+                <td class="p-gutter-md">Locked into native UI constraints</td>
+                <td class="p-gutter-md">100% preserved backend database and existing licenses</td>
+              </tr>
+              <tr>
+                <td class="p-gutter-md font-bold text-light-primary">Data Sync &amp; Validation</td>
+                <td class="p-gutter-md">Delayed exports and error-prone manual checks</td>
+                <td class="p-gutter-md">Real-time API bridge with automated validation rules</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-primary">Do we have to replace our existing software to get a better user interface?</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">No. NAVHYN Digital builds a custom frontend UI layer tailored to daily operations and integrates it directly with your existing backend software via secure APIs.</p>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-primary">How are permissions and data consistency maintained between the new UI and legacy software?</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">The integration bridge enforces role-based access control, schema validation, and idempotent real-time API synchronization so your existing software remains the single source of truth.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="bg-light-surface py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin">
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary" data-i18n="ctaEyebrow">Customised Solutions</span>
+            <h2 class="font-headline text-headline-lg text-light-primary text-balance" data-i18n="ctaTitle">Facing a Similar Software Challenge?</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="ctaBody">
+              Contact NAVHYN to discuss your workflows, software bottlenecks, or integration goals. We will design a customised solution adapted to how your teams actually work.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+            <a href="../contact/Contact.html?service=digital-use-cases" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-body font-medium hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" data-i18n="ctaBtn">Contact NAVHYN</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant py-12">
+    <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-headline text-headline-md text-dark-on-surface tracking-wide">NAVHYN DIGITAL</span>
+        <p class="font-body text-body-md text-dark-on-surface-variant" data-i18n="footerSub">Custom software, mobile apps, web engineering, APIs, and technical SEO.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg">
+        <a href="./DigitalUseCases.html" class="font-body text-body-md text-dark-secondary hover:underline" data-i18n="navUseCases">Use Cases</a>
+        <a href="../canada-home/CanadaHome.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary" data-i18n="footerGlobal">NAVHYN Global</a>
+        <a href="../contact/Contact.html?service=digital-use-cases" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary" data-i18n="footerContact">Contact</a>
+        <span class="font-mono text-label-sm text-dark-on-surface-variant">© 2026 NAVHYN Digital</span>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var T = {
+        en: {
+          allCases: "All Use Cases",
+          navSoftware: "Custom Software",
+          navMobile: "Mobile Apps",
+          navWeb: "Web & UI/UX",
+          navMarketing: "Marketing & SEO",
+          navApi: "API Integration",
+          navIt: "IT Consulting",
+          navUseCases: "Use Cases",
+          navCta: "Scope your build",
+          heroBadge: "USE CASE 01 · WEB UI/UX & API INTEGRATION",
+          heroTitle: "Custom Frontend UI Integrated with Existing Client Software",
+          heroBody: "When an organization's existing software did not match their day-to-day operational usage, NAVHYN Digital engineered a tailored frontend UI around their exact workflows and integrated it directly with their core system.",
+          heroBtn1: "Discuss a similar solution",
+          archEyebrow: "ARCHITECTURE FLOW",
+          archTag: "CASE 01",
+          l1Title: "LAYER 1 · CUSTOM FRONTEND UI",
+          l1Desc: "Role-specific screens built around daily operational tasks.",
+          l2Title: "LAYER 2 · INTEGRATION BRIDGE",
+          l2Desc: "Secure API connectors, validation rules, and real-time sync.",
+          l3Title: "LAYER 3 · EXISTING CLIENT SOFTWARE",
+          l3Desc: "Preserved business data, licensing, and core backend workflows.",
+          c1Eyebrow: "01 / The Challenge",
+          c1Title: "Software Not Adapted to Day-to-Day Usage",
+          c1Body: "The client was already using a core software platform for their operations, but its native interface was rigid and not adapted to their day-to-day workflows. Teams had to navigate cluttered screens, perform repetitive manual steps, and work around an experience that slowed down daily execution.",
+          c2Eyebrow: "02 / Client Requirements",
+          c2Title: "A UI Tailored to How Teams Actually Work",
+          c2Body: "The client wanted a clean, intuitive interface built around their daily operational sequence—preserving all underlying business records and licensing in their existing software without forcing a disruptive platform migration.",
+          c3Eyebrow: "03 / The Solution",
+          c3Title: "Bespoke Frontend UI + Real-Time Software Integration",
+          c3Body: "NAVHYN Digital designed and engineered a custom frontend UI shaped strictly around the client's operational requirements, then integrated it directly with their existing software via secure APIs so data, permissions, and updates stayed synchronized in real time.",
+          c4Eyebrow: "04 / Business Outcome",
+          c4Title: "Zero Core Disruption & Faster Daily Adoption",
+          c4Body: "Staff gained a purpose-built interface with fewer clicks and faster task completion, while the existing software remained the single source of truth—delivering immediate usability gains without replacing core infrastructure.",
+          ctaEyebrow: "Customised Solutions",
+          ctaTitle: "Facing a Similar Software Challenge?",
+          ctaBody: "Contact NAVHYN to discuss your workflows, software bottlenecks, or integration goals. We will design a customised solution adapted to how your teams actually work.",
+          ctaBtn: "Contact NAVHYN",
+          footerSub: "Custom software, mobile apps, web engineering, APIs, and technical SEO.",
+          footerGlobal: "NAVHYN Global",
+          footerContact: "Contact"
+        },
+        fr: {
+          allCases: "Tous les cas d'usage",
+          navSoftware: "Logiciels",
+          navMobile: "Apps Mobiles",
+          navWeb: "Web & UI/UX",
+          navMarketing: "Marketing & SEO",
+          navApi: "Intégration API",
+          navIt: "Conseil IT",
+          navUseCases: "Cas d'usage",
+          navCta: "Chiffrer votre projet",
+          heroBadge: "CAS D'USAGE 01 · UI/UX WEB & INTÉGRATION API",
+          heroTitle: "Interface Frontend sur Mesure Intégrée au Logiciel Existant du Client",
+          heroBody: "Lorsque le logiciel existant d'une entreprise ne correspondait plus à ses usages quotidiens, NAVHYN Digital a conçu une interface frontend sur mesure autour de ses flux métiers et l'a intégrée directement à son système central.",
+          heroBtn1: "Discuter d'une solution similaire",
+          archEyebrow: "ARCHITECTURE",
+          archTag: "CAS 01",
+          l1Title: "COUCHE 1 · INTERFACE FRONTEND SUR MESURE",
+          l1Desc: "Écrans dédiés par rôle, conçus autour des tâches opérationnelles quotidiennes.",
+          l2Title: "COUCHE 2 · PASSERELLE D'INTÉGRATION",
+          l2Desc: "Connecteurs API sécurisés, règles de validation et synchronisation en temps réel.",
+          l3Title: "COUCHE 3 · LOGICIEL CLIENT EXISTANT",
+          l3Desc: "Données métiers, licences et processus back-end entièrement préservés.",
+          c1Eyebrow: "01 / Le Défi",
+          c1Title: "Un logiciel inadapté à l'usage quotidien",
+          c1Body: "Le client utilisait déjà une plateforme logicielle centrale pour ses opérations, mais son interface native était rigide et peu adaptée au travail quotidien. Les équipes devaient naviguer dans des écrans surchargés et multiplier les saisies manuelles.",
+          c2Eyebrow: "02 / Besoin Client",
+          c2Title: "Une UI alignée sur les méthodes de travail réelles",
+          c2Body: "Le client souhaitait une interface claire et intuitive épousant sa séquence opérationnelle quotidienne—tout en conservant ses données et licences existantes sans migration risquée.",
+          c3Eyebrow: "03 / La Solution",
+          c3Title: "Frontend sur mesure + Intégration temps réel",
+          c3Body: "NAVHYN Digital a conçu et développé une interface frontend sur mesure répondant strictement aux exigences opérationnelles, puis l'a connectée au logiciel existant via des API sécurisées pour synchroniser données et droits en temps réel.",
+          c4Eyebrow: "04 / Résultat Métier",
+          c4Title: "Zéro interruption & Adoption immédiate",
+          c4Body: "Les équipes disposent désormais d'une interface rapide avec moins de clics, tandis que le logiciel existant reste la source de vérité unique—offrant un gain d'efficacité immédiat sans remplacer le socle technique.",
+          ctaEyebrow: "Solutions sur mesure",
+          ctaTitle: "Vous rencontrez un défi logiciel similaire ?",
+          ctaBody: "Contactez NAVHYN pour échanger sur vos processus, blocages logiciels ou objectifs d'intégration. Nous concevons des solutions adaptées à la réalité de vos équipes.",
+          ctaBtn: "Contacter NAVHYN",
+          footerSub: "Logiciels sur mesure, applications mobiles, ingénierie web, APIs et SEO technique.",
+          footerGlobal: "NAVHYN Global",
+          footerContact: "Contact"
+        }
+      };
+
+      window.setLang = function (lang) {
+        if (lang !== 'en' && lang !== 'fr') lang = 'en';
+        try { localStorage.setItem('navhyn_lang', lang); } catch (e) {}
+        document.documentElement.lang = lang === 'fr' ? 'fr' : 'en';
+        var dict = T[lang];
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (dict[key] !== undefined) el.textContent = dict[key];
+        });
+        var enBtn = document.getElementById('btn-lang-en');
+        var frBtn = document.getElementById('btn-lang-fr');
+        if (enBtn && frBtn) {
+          enBtn.className = lang === 'en'
+            ? 'px-2 py-0.5 rounded-sm font-mono text-label-sm bg-dark-secondary text-dark-on-secondary font-bold transition-colors'
+            : 'px-2 py-0.5 rounded-sm font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors';
+          frBtn.className = lang === 'fr'
+            ? 'px-2 py-0.5 rounded-sm font-mono text-label-sm bg-dark-secondary text-dark-on-secondary font-bold transition-colors'
+            : 'px-2 py-0.5 rounded-sm font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors';
+        }
+      };
+
+      var params = new URLSearchParams(window.location.search);
+      var qLang = (params.get('lang') || '').toLowerCase();
+      var saved = null;
+      try { saved = localStorage.getItem('navhyn_lang'); } catch (e) {}
+      if (qLang === 'en' || qLang === 'fr') window.setLang(qLang);
+      else if (saved === 'en' || saved === 'fr') window.setLang(saved);
+    })();
+  </script>
+  <script defer src="../../data/country-context.js"></script>
+
+
+</body></html>

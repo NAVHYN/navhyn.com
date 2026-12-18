@@ -1,0 +1,1270 @@
+<!DOCTYPE html><html lang="en-CA"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API &amp; ERP Integration in Canada | NAVHYN Digital</title>
+  <meta name="description" content="Connect QuickBooks Online, Xero, HRIS, payroll, CRM, and billing systems via resilient REST/GraphQL APIs and idempotent webhooks.">
+  <link rel="canonical" href="https://www.navhyn.com/screens/digital-ca-api-integration/DigitalCaApiIntegration.html">
+  <link rel="alternate" hreflang="en-CA" href="https://www.navhyn.com/screens/digital-ca-api-integration/DigitalCaApiIntegration.html">
+  <link rel="alternate" hreflang="fr-FR" href="https://www.navhyn.com/screens/digital-fr-api-integration/DigitalFrApiIntegration.html">
+  <link rel="alternate" hreflang="fr-CH" href="https://www.navhyn.com/screens/digital-ch-api-integration/DigitalChApiIntegration.html">
+  <link rel="alternate" hreflang="en-US" href="https://www.navhyn.com/screens/digital-us-api-integration/DigitalUsApiIntegration.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.navhyn.com/screens/digital-service-api-integration/DigitalServiceApiIntegration.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NAVHYN Digital">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:title" content="API &amp; ERP Integration in Canada | NAVHYN Digital">
+  <meta property="og:description" content="Connect QuickBooks Online, Xero, HRIS, payroll, CRM, and billing systems via resilient REST/GraphQL APIs and idempotent webhooks.">
+  <meta property="og:url" content="https://www.navhyn.com/screens/digital-ca-api-integration/DigitalCaApiIntegration.html">
+  <meta property="og:image" content="https://www.navhyn.com/images/hero_cross_border_office.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="API &amp; ERP Integration in Canada | NAVHYN Digital">
+  <meta name="twitter:description" content="Connect QuickBooks Online, Xero, HRIS, payroll, CRM, and billing systems via resilient REST/GraphQL APIs and idempotent webhooks.">
+  <meta name="twitter:image" content="https://www.navhyn.com/images/hero_cross_border_office.jpg">
+  <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@type":  "Service",
+    "name":  "API \u0026 ERP Integration in Canada",
+    "provider":  {
+                     "url":  "https://www.navhyn.com/",
+                     "name":  "NAVHYN Digital",
+                     "@type":  "Organization"
+                 },
+    "areaServed":  "CA",
+    "description":  "Connect QuickBooks Online, Xero, HRIS, payroll, CRM, and billing systems via resilient REST/GraphQL APIs and idempotent webhooks.",
+    "url":  "https://www.navhyn.com/screens/digital-ca-api-integration/DigitalCaApiIntegration.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@type":  "BreadcrumbList",
+    "itemListElement":  [
+                            {
+                                "position":  1,
+                                "name":  "NAVHYN",
+                                "item":  "https://www.navhyn.com/",
+                                "@type":  "ListItem"
+                            },
+                            {
+                                "position":  2,
+                                "name":  "NAVHYN Digital Canada",
+                                "item":  "https://www.navhyn.com/screens/digital-canada/DigitalCanada.html",
+                                "@type":  "ListItem"
+                            },
+                            {
+                                "position":  3,
+                                "name":  "API \u0026 ERP Integration in Canada",
+                                "item":  "https://www.navhyn.com/screens/digital-ca-api-integration/DigitalCaApiIntegration.html",
+                                "@type":  "ListItem"
+                            }
+                        ]
+}
+  </script>
+    <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@type":  "FAQPage",
+    "mainEntity":  [
+                       {
+                           "@type":  "Question",
+                           "name":  "Can you integrate Canadian accounting and tax rules (GST/HST/QST)?",
+                           "acceptedAnswer":  {
+                                                  "@type":  "Answer",
+                                                  "text":  "Yes. We map provincial tax codes, CAD/USD multi-currency rates, and payroll journal entries directly into QuickBooks Online or Xero."
+                                              }
+                       },
+                       {
+                           "@type":  "Question",
+                           "name":  "Do integration logs stay inside Canada?",
+                           "acceptedAnswer":  {
+                                                  "@type":  "Answer",
+                                                  "text":  "Yes. Middleware workers, queues, and audit logs run inside AWS ca-central-1 (Montreal) for PIPEDA and Law 25 compliance."
+                                              }
+                       },
+                       {
+                           "@type":  "Question",
+                           "name":  "How do you prevent duplicate invoices or lost records during API syncs?",
+                           "acceptedAnswer":  {
+                                                  "@type":  "Answer",
+                                                  "text":  "Every webhook and batch connector uses idempotency keys, transactional state tracking, automated retries, and a dead-letter reconciliation alert queue."
+                                              }
+                       },
+                       {
+                           "@type":  "Question",
+                           "name":  "Can you integrate legacy software that lacks modern REST APIs?",
+                           "acceptedAnswer":  {
+                                                  "@type":  "Answer",
+                                                  "text":  "Yes. We build secure middleware bridges over SOAP, SFTP flat-file feeds, ODBC/SQL read-replicas, or headless automation when legacy systems lack modern webhooks."
+                                              }
+                       }
+                   ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@type":  "FAQPage",
+    "mainEntity":  [
+                       {
+                           "@type":  "Question",
+                           "name":  "Can you integrate Canadian accounting and tax rules (GST/HST/QST)?",
+                           "acceptedAnswer":  {
+                                                  "@type":  "Answer",
+                                                  "text":  "Yes. We map provincial tax codes, CAD/USD multi-currency rates, and payroll journal entries directly into QuickBooks Online or Xero."
+                                              }
+                       },
+                       {
+                           "@type":  "Question",
+                           "name":  "Do integration logs stay inside Canada?",
+                           "acceptedAnswer":  {
+                                                  "@type":  "Answer",
+                                                  "text":  "Yes. Middleware workers, queues, and audit logs run inside AWS ca-central-1 (Montreal) for PIPEDA and Law 25 compliance."
+                                              }
+                       },
+                       {
+                           "@type":  "Question",
+                           "name":  "How do you prevent duplicate invoices or lost records during API syncs?",
+                           "acceptedAnswer":  {
+                                                  "@type":  "Answer",
+                                                  "text":  "Every webhook and batch connector uses idempotency keys, transactional state tracking, automated retries, and a dead-letter reconciliation alert queue."
+                                              }
+                       },
+                       {
+                           "@type":  "Question",
+                           "name":  "Can you integrate legacy software that lacks modern REST APIs?",
+                           "acceptedAnswer":  {
+                                                  "@type":  "Answer",
+                                                  "text":  "Yes. We build secure middleware bridges over SOAP, SFTP flat-file feeds, ODBC/SQL read-replicas, or headless automation when legacy systems lack modern webhooks."
+                                              }
+                       }
+                   ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="../../assets/navhyn.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=Ubuntu:wght@400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+</head>
+<body class="theme-digital bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-mono text-label-sm text-dark-secondary uppercase tracking-wider">NAVHYN DIGITAL · CANADA · API INTEGRATION</span>
+        <nav aria-label="Country service equivalents" class="hidden sm:flex items-center gap-gutter-sm">
+          <a href="./DigitalCaApiIntegration.html" class="font-mono text-label-sm text-dark-secondary font-bold">Canada</a>
+          <span class="text-dark-outline" aria-hidden="true">/</span>
+          <a href="../digital-fr-api-integration/DigitalFrApiIntegration.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">France</a>
+          <span class="text-dark-outline" aria-hidden="true">/</span>
+          <a href="../digital-ch-api-integration/DigitalChApiIntegration.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Switzerland</a>
+          <span class="text-dark-outline" aria-hidden="true">/</span>
+          <a href="../digital-us-api-integration/DigitalUsApiIntegration.html" class="font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">USA</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <a href="../digital-canada/DigitalCanada.html" class="font-mono text-label-sm text-dark-tertiary hover:text-dark-on-surface transition-colors inline-flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_back</span>
+        <span>Digital Canada Hub</span>
+      </a>
+        <div class="flex items-center gap-1" role="group" aria-label="Language switcher">
+          <button id="btn-lang-en" type="button" onclick="setLang(&#39;en&#39;)" class="px-2 py-0.5 rounded-sm font-mono text-label-sm bg-dark-secondary text-dark-on-secondary font-bold transition-colors">EN</button>
+          <button id="btn-lang-fr" type="button" onclick="setLang(&#39;fr&#39;)" class="px-2 py-0.5 rounded-sm font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">FR</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-40">
+    <div class="max-w-[1240px] mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../digital-canada/DigitalCanada.html" class="flex items-center shrink-0">
+        <img src="../../assets/img/navhyn-digital.png" alt="NAVHYN Digital" class="h-10 w-auto object-contain" decoding="async" width="480" height="142">
+      </a>
+      <nav aria-label="Digital services navigation" class="hidden lg:flex items-center gap-gutter-md">
+        <a href="../digital-ca-software/DigitalCaSoftware.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Custom Software</a>
+        <a href="../digital-ca-mobile/DigitalCaMobile.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Mobile Apps</a>
+        <a href="../digital-ca-web-ux/DigitalCaWebUx.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Web &amp; UI/UX</a>
+        <a href="../digital-ca-marketing-seo/DigitalCaMarketingSeo.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Marketing &amp; SEO</a>
+        <a href="./DigitalCaApiIntegration.html" class="font-body text-label-lg text-light-secondary font-medium underline underline-offset-4">API Integration</a>
+        <a href="../digital-ca-it-consulting/DigitalCaItConsulting.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">IT Consulting</a>
+        <a href="../digital-use-cases/DigitalUseCases.html" class="font-body text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Use Cases</a>
+      </nav>
+      <a href="../contact/Contact.html?service=digital-ca" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary font-body font-medium hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg">Scope an integration</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero -->
+    <section class="bg-light-surface py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center px-gutter-sm py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm uppercase tracking-wider">05 / API &amp; SYSTEM INTEGRATION · CANADA</span>
+          </div>
+          <h1 class="font-display text-display-lg text-light-primary text-balance" data-design-text-token="display-lg">
+            API &amp; Enterprise System Integration for Canada
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Eliminate manual CSV exports between your Canadian payroll, accounting, HRIS, and CRM platforms. We engineer idempotent REST/GraphQL pipelines with dead-letter queues and Canadian data residency.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="../contact/Contact.html?service=digital-ca" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary font-body font-medium hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore Canadian API architecture</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="#capabilities" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body font-medium hover:border-light-secondary hover:text-light-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">View integration patterns</span>
+            </a>
+            <a href="../digital-use-cases/DigitalUseCases.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md border border-light-secondary bg-light-secondary-container/40 text-light-primary font-body font-medium hover:bg-light-secondary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">cases</span>
+              <span data-design-text-token="label-lg">View Use Cases</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-dark-surface text-dark-on-surface border border-dark-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+              <span class="font-mono text-label-sm text-dark-secondary uppercase tracking-wider">CANADA PIPELINE TELEMETRY</span>
+              <span class="font-mono text-label-sm text-dark-tertiary tabular-nums">REST · GRAPHQL · WEBHOOKS</span>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant block mb-gutter-xs">DELIVERY</span>
+                <span class="font-display text-headline-md text-dark-on-surface tabular-nums">Idempotent</span>
+              </div>
+              <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant block mb-gutter-xs">LATENCY</span>
+                <span class="font-display text-headline-md text-dark-secondary">&lt;120ms</span>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between font-mono text-mono-md text-dark-on-surface-variant">
+                <span>Accounting &amp; Tax</span>
+                <span class="text-dark-secondary">QuickBooks · Xero · GST/QST</span>
+              </div>
+              <div class="flex items-center justify-between font-mono text-mono-md text-dark-on-surface-variant">
+                <span>HR &amp; CRM</span>
+                <span class="text-dark-secondary">BambooHR · Workday · HubSpot</span>
+              </div>
+              <div class="flex items-center justify-between font-mono text-mono-md text-dark-on-surface-variant">
+                <span>Residency</span>
+                <span class="text-dark-secondary">PIPEDA · AWS Montreal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities -->
+    <section id="capabilities" class="bg-light-surface-container-low py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-prose">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary">Integration Engineering</span>
+          <h2 class="font-headline text-headline-lg text-light-primary text-balance">Resilient Connections Across Your Canadian Stack</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary block mb-gutter-xs">01 / CUSTOM API DESIGN</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">OpenAPI &amp; GraphQL Gateways</h3>
+              </div>
+              <span class="material-symbols-outlined text-light-secondary text-[24px]" aria-hidden="true">api</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Versioned, documented, and rate-limited APIs with OAuth 2.0 / mTLS security for internal and partner ecosystems.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary block mb-gutter-xs">02 / EVENT-DRIVEN SYNC</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Webhooks &amp; Message Queues</h3>
+              </div>
+              <span class="material-symbols-outlined text-light-secondary text-[24px]" aria-hidden="true">hub</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Idempotent event pipelines with retries and dead-letter replay so no CAD invoice or payroll run is ever lost.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary block mb-gutter-xs">03 / SAAS CONNECTORS</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">QuickBooks, Xero, HRIS &amp; CRM</h3>
+              </div>
+              <span class="material-symbols-outlined text-light-secondary text-[24px]" aria-hidden="true">sync_alt</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Bi-directional sync across QuickBooks Online, Xero, HRIS platforms, and Salesforce with tax-code accuracy.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary block mb-gutter-xs">04 / OBSERVABILITY</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Alerting, Audit Logs &amp; SLAs</h3>
+              </div>
+              <span class="material-symbols-outlined text-light-secondary text-[24px]" aria-hidden="true">monitoring</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              End-to-end request tracing, schema validation, and instant Slack/email alerts if a third-party API degrades.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+        <!-- Stack & Engagement Models -->
+    <section class="bg-light-surface-container-low py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-prose">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary">Architecture &amp; Standards</span>
+          <h2 class="font-headline text-headline-lg text-light-primary text-balance">API Engineering, Middleware &amp; Enterprise Connectors</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">Fault-tolerant REST, GraphQL, and event-driven integrations eliminating manual CSV exports across finance, HR, and CRM.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">API PROTOCOLS</span>
+            <p class="font-body text-body-md text-light-on-surface font-medium">REST, GraphQL, OpenAPI 3.1 Specs, Versioned Contracts &amp; SDKs</p>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">RELIABILITY PATTERNS</span>
+            <p class="font-body text-body-md text-light-on-surface font-medium">Idempotency Keys, Exponential Backoff, Dead-Letter Queues, Replay Logs</p>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">SECURITY &amp; AUTH</span>
+            <p class="font-body text-body-md text-light-on-surface font-medium">OAuth 2.0, OIDC, HMAC Webhook Signatures, mTLS, Secret Rotation</p>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">OBSERVABILITY</span>
+            <p class="font-body text-body-md text-light-on-surface font-medium">Structured Correlation IDs, Latency Alerts, Automated Reconciliation</p>
+          </article>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary">Engagement Models</span>
+            <h3 class="font-headline text-headline-md text-light-primary">Fixed-Scope Delivery (NAVHYN Digital) vs. Dedicated India Squad (NAVHYN People EOR)</h3>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-dark-surface text-dark-on-surface">
+                  <th class="p-gutter-md font-mono text-label-sm uppercase">Model</th>
+                  <th class="p-gutter-md font-mono text-label-sm uppercase">Best Fit</th>
+                  <th class="p-gutter-md font-mono text-label-sm uppercase">Governance &amp; IP</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline/20 font-body text-body-md text-light-on-surface-variant">
+                <tr>
+                  <td class="p-gutter-md font-bold text-light-primary">Fixed-Scope Sprints (NAVHYN Digital)</td>
+                  <td class="p-gutter-md">New platforms, custom UI overlays, API integrations, technical SEO audits</td>
+                  <td class="p-gutter-md">Milestone-backed delivery, NAVHYN engineering lead, 100% IP handover (<a href="../digital-use-cases/DigitalUseCases.html" class="underline text-light-secondary">view use cases</a>)</td>
+                </tr>
+                <tr>
+                  <td class="p-gutter-md font-bold text-light-primary">Dedicated India Team (<a href="../service-eor/ServiceEor.html" class="underline text-light-secondary">NAVHYN People EOR</a>)</td>
+                  <td class="p-gutter-md">Long-term product roadmap and scaling dedicated engineers in India</td>
+                  <td class="p-gutter-md">Your engineering managers lead daily sprints; NAVHYN handles EOR payroll &amp; Grade-A offices</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+            <span class="font-body text-body-md text-light-on-surface-variant">Ready to compare sprint pricing or dedicated team costs?</span>
+            <a href="../contact/Contact.html?service=digital-ca" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-md bg-light-primary text-light-on-primary font-body font-medium hover:bg-light-primary-container transition-colors">
+              <span>Scope Your Project</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Country FAQ -->
+    <section class="bg-light-surface py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs max-w-prose">
+          <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary">Canada Governance &amp; Delivery</span>
+          <h2 class="font-headline text-headline-lg text-light-primary">Canada Service FAQ</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-primary">Can you integrate Canadian accounting and tax rules (GST/HST/QST)?</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Yes. We map provincial tax codes, CAD/USD multi-currency rates, and payroll journal entries directly into QuickBooks Online or Xero.</p>
+          </div>
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-primary">Do integration logs stay inside Canada?</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Yes. Middleware workers, queues, and audit logs run inside AWS ca-central-1 (Montreal) for PIPEDA and Law 25 compliance.</p>
+          </div>
+        
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-primary">How do you prevent duplicate invoices or lost records during API syncs?</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Every webhook and batch connector uses idempotency keys, transactional state tracking, automated retries, and a dead-letter reconciliation alert queue.</p>
+          </div>
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-primary">Can you integrate legacy software that lacks modern REST APIs?</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Yes. We build secure middleware bridges over SOAP, SFTP flat-file feeds, ODBC/SQL read-replicas, or headless automation when legacy systems lack modern webhooks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cross Links -->
+    <section class="bg-light-surface-container-low py-section border-b border-light-outline-variant">
+      <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-label-sm uppercase tracking-wider text-light-secondary">Explore NAVHYN Digital · Canada</span>
+            <h2 class="font-headline text-headline-md text-light-primary">Related Engineering &amp; Growth Services in Canada</h2>
+          </div>
+          <a href="../digital-canada/DigitalCanada.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-secondary hover:underline">
+            <span>Digital Canada Hub</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <a href="../digital-ca-software/DigitalCaSoftware.html" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md hover:border-light-secondary transition-colors flex items-center justify-between">
+            <span class="font-body text-label-lg text-light-on-surface">Custom Software</span>
+            <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="../digital-ca-mobile/DigitalCaMobile.html" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md hover:border-light-secondary transition-colors flex items-center justify-between">
+            <span class="font-body text-label-lg text-light-on-surface">Mobile Apps</span>
+            <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="../digital-ca-web-ux/DigitalCaWebUx.html" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md hover:border-light-secondary transition-colors flex items-center justify-between">
+            <span class="font-body text-label-lg text-light-on-surface">Web &amp; UI/UX</span>
+            <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="../digital-ca-it-consulting/DigitalCaItConsulting.html" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md hover:border-light-secondary transition-colors flex items-center justify-between">
+            <span class="font-body text-label-lg text-light-on-surface">IT Consulting</span>
+            <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant py-12">
+    <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-headline text-headline-md text-dark-on-surface tracking-wide">NAVHYN DIGITAL · CANADA</span>
+        <p class="font-body text-body-md text-dark-on-surface-variant">PIPEDA &amp; Law 25 compliant software, mobile apps, web engineering, APIs, and technical SEO.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg">
+        <a href="../digital-use-cases/DigitalUseCases.html" class="font-body text-body-md text-dark-secondary hover:underline">Use Cases</a>
+        <a href="../canada-home/CanadaHome.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary">NAVHYN Canada</a>
+        <a href="../contact/Contact.html?service=digital-ca" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary">Contact</a>
+        <span class="font-mono text-label-sm text-dark-on-surface-variant">© 2026 NAVHYN Digital</span>
+      </div>
+    </div>
+  </footer>
+  <script defer src="../../data/country-context.js"></script>
+  <script>(function () {
+  var isCanada = /digital-?ca/i.test(window.location.pathname);
+  var nativeLang = isCanada ? 'en' : 'fr';
+
+  // Exact normalized string translations:
+  // For Canada (native 'en'): maps EN -> FR
+  var EN_TO_FR = {
+    "NAVHYN DIGITAL · CANADA": "NAVHYN DIGITAL · CANADA",
+    "Canada": "Canada",
+    "France": "France",
+    "Switzerland": "Suisse",
+    "USA": "États-Unis",
+    "NAVHYN Canada Hub": "Hub NAVHYN Canada",
+    "Digital Canada Hub": "Hub Digital Canada",
+    "Custom Software": "Logiciels sur Mesure",
+    "Mobile Apps": "Apps Mobiles",
+    "Web & UI/UX": "Web & UI/UX",
+    "Marketing & SEO": "Marketing & SEO",
+    "API Integration": "Intégration API",
+    "IT Consulting": "Conseil IT",
+    "Use Cases": "Cas d'usage",
+    "Scope your build": "Chiffrer votre projet",
+    "Scope your app": "Chiffrer votre app",
+    "Scope an integration": "Chiffrer une intégration",
+    "Start a web project": "Lancer un projet web",
+    "Request SEO audit": "Demander un audit SEO",
+    "Schedule IT review": "Planifier un point IT",
+    "CANADA · PIPEDA & LAW 25 READY": "CANADA · CONFORME LPRPDE & LOI 25",
+    "Custom Software, Web & API Engineering for Canadian Businesses": "Logiciels sur Mesure, Web & Ingénierie API pour les Entreprises Canadiennes",
+    "Serving Toronto, Montreal, Vancouver, Calgary, and Ottawa with bilingual EN/FR digital engineering, PIPEDA & Quebec Law 25 data governance, and CAD-invoiced delivery.": "Au service de Toronto, Montréal, Vancouver, Calgary et Ottawa : ingénierie numérique bilingue EN/FR, gouvernance LPRPDE & Loi 25 du Québec, et facturation en CAD.",
+    "Discuss your Canadian project": "Discuter de votre projet canadien",
+    "View Use Cases": "Voir les cas d'usage",
+    "CANADA DELIVERY SPEC": "SPÉCIFICATIONS CANADA",
+    "Cloud Region": "Région Cloud",
+    "AWS ca-central-1 (Montreal)": "AWS ca-central-1 (Montréal)",
+    "Compliance": "Conformité",
+    "PIPEDA · Law 25 · IAM": "LPRPDE · Loi 25 · IAM",
+    "Languages": "Langues",
+    "Bilingual EN / FR": "Bilingue EN / FR",
+    "Billing": "Facturation",
+    "CAD · GST/HST/QST": "CAD · TPS/TVH/TVQ",
+    "6 Services for Canada": "6 Services pour le Canada",
+    "Software Built for Canadian Operations": "Des Logiciels Conçus pour les Opérations Canadiennes",
+    "01 / CUSTOM SOFTWARE · CANADA": "01 / LOGICIELS SUR MESURE · CANADA",
+    "Custom Software Development & Integrations": "Développement Logiciel sur Mesure & Intégrations",
+    "Custom Software Development & Integrations for Canada": "Développement Logiciel sur Mesure & Intégrations pour le Canada",
+    "Bespoke portals, internal ERP tools, and custom frontend UIs over your existing software.": "Portails sur mesure, outils ERP internes et interfaces front-end connectées à vos logiciels existants.",
+    "02 / MOBILE APPS · CANADA": "02 / APPLICATIONS MOBILES · CANADA",
+    "Mobile Applications (iOS & Android)": "Applications Mobiles (iOS & Android)",
+    "Mobile Applications (iOS & Android) for Canada": "Applications Mobiles (iOS & Android) pour le Canada",
+    "Native and cross-platform mobile apps with bilingual EN/FR UX and offline field support.": "Applications mobiles natives et multiplateformes avec UX bilingue EN/FR et mode hors-ligne terrain.",
+    "03 / WEB DESIGN, UI/UX & AODA · CANADA": "03 / DESIGN WEB, UI/UX & LAPHO · CANADA",
+    "Web Design, UI/UX & AODA Compliance": "Design Web, UI/UX & Conformité LAPHO",
+    "Website Design, UI/UX & AODA Web Engineering for Canada": "Design Web, UI/UX & Ingénierie Web LAPHO pour le Canada",
+    "WCAG 2.1 AA accessible websites, design systems, and fast Core Web Vitals builds.": "Sites web accessibles WCAG 2.1 AA, design systems et performances Core Web Vitals.",
+    "04 / DIGITAL MARKETING & SEO · CANADA": "04 / MARKETING DIGITAL & SEO · CANADA",
+    "Digital Marketing & Bilingual SEO": "Marketing Digital & SEO Bilingue",
+    "Digital Marketing & Bilingual Technical SEO for Canada": "Marketing Digital & SEO Technique Bilingue pour le Canada",
+    "Technical SEO for English and French Canadian search intent with CRM attribution.": "SEO technique pour l'intention de recherche canadienne en anglais et en français avec attribution CRM.",
+    "05 / API & SYSTEM INTEGRATION · CANADA": "05 / INTÉGRATION API & SYSTÈMES · CANADA",
+    "API & System Integration": "Intégration API & Systèmes",
+    "API & Enterprise System Integration for Canada": "Intégration API & Systèmes d'Entreprise pour le Canada",
+    "Connect QuickBooks Online, Xero, HRIS, CRM, and payment gateways cleanly.": "Connectez proprement QuickBooks Online, Xero, SIRH, CRM et passerelles de paiement.",
+    "06 / IT CONSULTING & SUPPORT · CANADA": "06 / CONSEIL IT & SUPPORT · CANADA",
+    "IT Consulting & Ongoing Support": "Conseil IT & Support Continu",
+    "IT Consulting & Ongoing Support for Canadian Organizations": "Conseil IT & Support Continu pour les Organisations Canadiennes",
+    "Architecture audits, cloud cost optimization, and SLA-backed Canadian support.": "Audits d'architecture, optimisation des coûts cloud et support canadien sous SLA.",
+    "Explore": "Découvrir",
+    "Canada Governance & Delivery": "Gouvernance & Livraison au Canada",
+    "Full-Stack Engineering & Growth in Canada": "Ingénierie Full-Stack & Croissance au Canada",
+    "RESIDENCY": "RÉSIDENCE",
+    "Residency": "Résidence",
+    "PIPEDA · AWS Montreal": "LPRPDE · AWS Montréal",
+    "COMPLIANCE": "CONFORMITÉ",
+    "BILINGUAL": "BILINGUE",
+    "EN / FR": "EN / FR",
+    "OWNERSHIP": "PROPRIÉTÉ",
+    "100% IP": "IP 100%",
+    "Canada FAQ": "FAQ Canada",
+    "Canada Service FAQ": "FAQ Services Canada",
+    "Frequently Asked Questions": "Questions Fréquentes",
+    "Do you build for Quebec Law 25 and PIPEDA?": "Développez-vous en conformité avec la Loi 25 du Québec et la LPRPDE ?",
+    "Yes. We deploy databases and application workloads in AWS ca-central-1 (Montreal) or Canadian sovereign regions to satisfy PIPEDA and Quebec Law 25.": "Oui. Nous déployons vos bases de données et charges applicatives dans AWS ca-central-1 (Montréal) ou des régions souveraines canadiennes pour respecter la LPRPDE et la Loi 25.",
+    "Can you build bilingual English and French Canadian sites?": "Pouvez-vous créer des sites canadiens bilingues français et anglais ?",
+    "Yes. We implement clean en-CA and fr-CA routing, hreflang tags, and synchronized headless CMS structures.": "Oui. Nous mettons en place un routage propre en-CA et fr-CA, des balises hreflang et des structures CMS headless synchronisées.",
+    "Can we combine NAVHYN Digital with NAVHYN People in Canada?": "Peut-on combiner NAVHYN Digital avec NAVHYN People au Canada ?",
+    "Yes. Many Canadian firms hire dedicated engineers via NAVHYN EOR or engage NAVHYN Digital directly for fixed-scope software delivery.": "Oui. De nombreuses entreprises canadiennes recrutent des ingénieurs dédiés via NAVHYN EOR ou confient à NAVHYN Digital des livraisons logicielles au forfait.",
+    "Custom software, mobile apps, web engineering, APIs, and technical SEO.": "Logiciels sur mesure, applications mobiles, ingénierie web, API et SEO technique.",
+    "NAVHYN Canada": "NAVHYN Canada",
+    "Contact": "Contact",
+    "© 2026 NAVHYN Digital": "© 2026 NAVHYN Digital",
+    "NAVHYN DIGITAL · CANADA · SOFTWARE": "NAVHYN DIGITAL · CANADA · LOGICIELS",
+    "NAVHYN DIGITAL · CANADA · MOBILE": "NAVHYN DIGITAL · CANADA · MOBILE",
+    "NAVHYN DIGITAL · CANADA · WEB & UI/UX": "NAVHYN DIGITAL · CANADA · WEB & UI/UX",
+    "NAVHYN DIGITAL · CANADA · MARKETING & SEO": "NAVHYN DIGITAL · CANADA · MARKETING & SEO",
+    "NAVHYN DIGITAL · CANADA · API INTEGRATION": "NAVHYN DIGITAL · CANADA · INTÉGRATION API",
+    "NAVHYN DIGITAL · CANADA · IT CONSULTING": "NAVHYN DIGITAL · CANADA · CONSEIL IT",
+    "We engineer bilingual EN/FR enterprise portals, workflow automation, and custom frontend layers over your existing tools—hosted in Montreal (ca-central-1) and compliant with PIPEDA and Quebec Law 25.": "Nous concevons des portails d'entreprise bilingues EN/FR, l'automatisation des workflows et des couches front-end sur mesure au-dessus de vos outils existants—hébergés à Montréal (ca-central-1) et conformes à la LPRPDE et à la Loi 25.",
+    "Book a Canadian architecture review": "Réserver une revue d'architecture canadienne",
+    "Inspect deliverables": "Voir les livrables",
+    "CANADA SYSTEM ARCHITECTURE": "ARCHITECTURE SYSTÈME CANADA",
+    "Design Systems": "Design Systems",
+    "Next.js · Astro · Tailwind": "Next.js · Astro · Tailwind",
+    "Integrations": "Intégrations",
+    "QuickBooks · Xero · HRIS": "QuickBooks · Xero · SIRH",
+    "PIPEDA · L25": "LPRPDE · Loi 25",
+    "CAD · GST/QST": "CAD · TPS/TVQ",
+    "Core Capabilities": "Capacités Clés",
+    "Core Engineering Scope": "Périmètre d'Ingénierie",
+    "01 / BILINGUAL PORTALS": "01 / PORTAILS BILINGUES",
+    "Custom Enterprise Portals & Client Apps": "Portails d'Entreprise & Applications Clients",
+    "Centralize multi-province operations, bilingual EN/FR client portals, and document vaults under Canadian data residency.": "Centralisez vos opérations multi-provinces, portails clients bilingues EN/FR et coffres-forts documentaires avec résidence des données au Canada.",
+    "02 / ENTERPRISE CORE": "02 / CŒUR APPLICATIF",
+    "Internal Operations & ERP Modules": "Opérations Internes & Modules ERP",
+    "Replace brittle spreadsheets with role-based dashboards, automated invoicing in CAD, and multi-entity reporting.": "Remplacez les tableurs fragiles par des tableaux de bord RBAC, la facturation automatisée en CAD et le reporting multi-entités.",
+    "03 / DATA MIGRATION": "03 / MIGRATION DE DONNÉES",
+    "Legacy Modernization & Cloud Refactoring": "Modernisation & Refonte Cloud",
+    "Migrate on-premise legacy systems to modular APIs and Canadian cloud infrastructure with zero operational downtime.": "Migrez vos systèmes historiques sur site vers des API modulaires et une infrastructure cloud canadienne sans interruption.",
+    "04 / GOVERNANCE": "04 / GOUVERNANCE",
+    "PIPEDA, Law 25 & CI/CD Pipelines": "LPRPDE, Loi 25 & Pipelines CI/CD",
+    "Automated test suites, consent logging, encrypted storage at rest, and full repository handover to your Canadian team.": "Suites de tests automatisés, journalisation du consentement, stockage chiffré au repos et remise complète des dépôts à votre équipe.",
+    "Is our data hosted exclusively in Canada?": "Nos données sont-elles hébergées exclusivement au Canada ?",
+    "Do we receive 100% of the source code and IP?": "Recevons-nous 100 % du code source et de la propriété intellectuelle ?",
+    "Yes. Your Canadian entity owns 100% of the repositories, cloud scripts, and documentation from day one, billed in CAD.": "Oui. Votre entité canadienne détient 100 % des dépôts, scripts cloud et documentations dès le premier jour, facturés en CAD.",
+    "Can you integrate Canadian accounting and tax rules (GST/HST/QST)?": "Pouvez-vous intégrer les règles comptables et fiscales canadiennes (TPS/TVH/TVQ) ?",
+    "Yes. We map provincial tax codes, CAD/USD multi-currency rates, and payroll journal entries directly into QuickBooks Online or Xero.": "Oui. Nous mappons les codes fiscaux provinciaux, les taux multidevises CAD/USD et les écritures de paie directement dans QuickBooks Online ou Xero.",
+    "Related Engineering & Growth Services in Canada": "Services Associés d'Ingénierie & Croissance au Canada",
+    "From bilingual customer apps to offline-capable field and employee self-service tools across Canada, we engineer Swift, Kotlin, and React Native / Flutter apps built for App Store and Google Play.": "Des applications clients bilingues aux outils terrain hors-ligne et portails employés au Canada, nous développons en Swift, Kotlin et React Native / Flutter pour App Store et Google Play.",
+    "Discuss your Canadian mobile roadmap": "Discuter de votre feuille de route mobile",
+    "View mobile capabilities": "Voir les capacités mobiles",
+    "CANADA MOBILE STACK": "STACK MOBILE CANADA",
+    "Native Stack": "Stack Native",
+    "SwiftUI · Jetpack Compose": "SwiftUI · Jetpack Compose",
+    "Cross-Platform": "Multiplateforme",
+    "React Native · Flutter": "React Native · Flutter",
+    "iOS 17+ · ANDROID 14+": "iOS 17+ · ANDROID 14+",
+    "CRASH-FREE": "STABILITÉ",
+    "End-to-End Canadian Mobile Delivery": "Livraison Mobile Canadienne de Bout en Bout",
+    "01 / NATIVE IOS & ANDROID": "01 / NATIF IOS & ANDROID",
+    "Platform-Native Performance": "Performance Native",
+    "Hardware-accelerated interfaces in Swift and Kotlin with FaceID/biometric login and localized EN/FR push notifications.": "Interfaces accélérées matériellement en Swift et Kotlin avec FaceID/biométrie et notifications push localisées EN/FR.",
+    "02 / CROSS-PLATFORM": "02 / MULTIPLATEFORME",
+    "Shared Codebase, Native Feel": "Code Partagé, Rendu Natif",
+    "Launch simultaneously on iOS and Android with React Native or Flutter—cutting maintenance costs while keeping 60fps speed.": "Lancez simultanément sur iOS et Android avec React Native ou Flutter—réduisant les coûts tout en gardant 60fps.",
+    "03 / OFFLINE & SYNC": "03 / HORS-LIGNE & SYNC",
+    "Resilient Field & Logistics Sync": "Synchronisation Terrain Résiliente",
+    "Queue actions offline in remote Canadian regions and reconcile cleanly with Canadian cloud APIs once reconnected.": "Mettez les actions en file hors-ligne dans les régions éloignées du Canada et resynchronisez proprement à la reconnexion.",
+    "04 / STORE RELEASE": "04 / PUBLICATION STORES",
+    "App Store & Play Store Compliance": "Conformité App Store & Play Store",
+    "Automated Fastlane builds, bilingual store listings, Law 25 privacy manifests, and ongoing OS upgrade support.": "Builds Fastlane automatisés, fiches stores bilingues, manifestes Loi 25 et maintenance OS continue.",
+    "Do you support bilingual English and French mobile interfaces?": "Prenez-vous en charge les interfaces mobiles bilingues anglais et français ?",
+    "Yes. All Canadian mobile apps are architected with i18n/l10n from day one, including bilingual App Store and Google Play metadata.": "Oui. Toutes nos apps canadiennes sont conçues avec i18n/l10n dès le premier jour, y compris les métadonnées stores bilingues.",
+    "Can mobile app data stay within Canadian cloud regions?": "Les données de l'app mobile peuvent-elles rester dans des régions cloud canadiennes ?",
+    "Yes. Backend APIs, push notification payloads, and encrypted databases are hosted in Montreal (ca-central-1).": "Oui. Les API backend, charges de notifications push et bases chiffrées sont hébergées à Montréal (ca-central-1).",
+    "We pair research-backed UI/UX design systems with clean, semantic, bilingual EN/FR frontend engineering—built for WCAG 2.1 AA / AODA compliance, 95+ Lighthouse scores, and Canadian search visibility.": "Nous associons des design systems UI/UX fondés sur la recherche à un développement front-end sémantique et bilingue EN/FR—conçu pour la conformité WCAG 2.1 AA / LAPHO, des scores Lighthouse 95+ et le référencement canadien.",
+    "Request a Canadian UX & web audit": "Demander un audit UX & web canadien",
+    "Explore web deliverables": "Voir les livrables web",
+    "CANADA WEB BENCHMARKS": "STANDARDS WEB CANADA",
+    "Accessibility": "Accessibilité",
+    "WCAG 2.1 AA · AODA": "WCAG 2.1 AA · LAPHO",
+    "Frameworks": "Frameworks",
+    "Figma · Token Kits": "Figma · Kits de Tokens",
+    "LIGHTHOUSE": "LIGHTHOUSE",
+    "Accessible, Bilingual Web Platforms": "Plateformes Web Accessibles et Bilingues",
+    "01 / UI/UX ARCHITECTURE": "01 / ARCHITECTURE UI/UX",
+    "User Journeys & Component Systems": "Parcours Utilisateurs & Systèmes de Composants",
+    "Information architecture, interactive prototypes, and reusable design systems tailored for Canadian B2B and public-sector buyers.": "Architecture de l'information, prototypes interactifs et design systems réutilisables adaptés aux acheteurs B2B et publics canadiens.",
+    "02 / RESPONSIVE DEV": "02 / DÉVELOPPEMENT RESPONSIF",
+    "Pixel-Accurate, AODA-Compliant Code": "Code Précis et Conforme LAPHO",
+    "Semantic HTML, keyboard navigation, and contrast-verified Tailwind components tested across desktop and mobile.": "HTML sémantique, navigation clavier et composants Tailwind aux contrastes vérifiés sur desktop et mobile.",
+    "03 / SEO FOUNDATIONS": "03 / BASES SEO",
+    "Core Web Vitals & Structured Data": "Core Web Vitals & Données Structurées",
+    "Clean URL hierarchies, JSON-LD schema markup, en-CA/fr-CA hreflang tags, and sub-second page loads.": "Hiérarchies d'URL propres, balisage JSON-LD, balises hreflang en-CA/fr-CA et chargements sous la seconde.",
+    "04 / CMS & BILINGUAL": "04 / CMS & BILINGUE",
+    "Headless CMS & EN/FR Workflows": "CMS Headless & Workflows EN/FR",
+    "Empower Canadian marketing teams to publish English and French landing pages with synchronized editorial workflows.": "Permettez aux équipes marketing canadiennes de publier des pages anglaises et françaises avec des workflows éditoriaux synchronisés.",
+    "Do your websites meet Ontario AODA and WCAG 2.1 AA standards?": "Vos sites respectent-ils les normes ontariennes LAPHO et WCAG 2.1 AA ?",
+    "Yes. Every component, contrast ratio, focus ring, and ARIA landmark is audited against WCAG 2.1 Level AA.": "Oui. Chaque composant, ratio de contraste, anneau de focus et repère ARIA est audité selon WCAG 2.1 Niveau AA.",
+    "Capture high-intent English and French search demand across Toronto, Montreal, Vancouver, and Calgary with technical SEO engineering, en-CA/fr-CA hreflang governance, and Law 25 compliant attribution.": "Captez la demande de recherche en anglais et en français à Toronto, Montréal, Vancouver et Calgary grâce au SEO technique, à la gouvernance hreflang en-CA/fr-CA et à une attribution conforme à la Loi 25.",
+    "Book a Canadian SEO audit": "Réserver un audit SEO canadien",
+    "Explore growth scope": "Voir le périmètre croissance",
+    "CANADA SEARCH & ANALYTICS": "RECHERCHE & ANALYTIQUE CANADA",
+    "Canadian Search": "Recherche Canadienne",
+    "en-CA / fr-CA Topic Clusters": "Clusters Thématiques en-CA / fr-CA",
+    "Attribution": "Attribution",
+    "EN-CA · FR-CA · GA4": "EN-CA · FR-CA · GA4",
+    "INDEX HEALTH": "SANTÉ INDEXATION",
+    "Measurable Bilingual Search & Demand Generation": "SEO Bilingue & Génération de Demande Mesurable",
+    "01 / TECHNICAL SEO": "01 / SEO TECHNIQUE",
+    "Crawlability, Speed & Schema": "Indexabilité, Vitesse & Schema",
+    "Eliminate indexation gaps, duplicate canonicals, and Core Web Vitals bottlenecks across English and French pages.": "Éliminez les lacunes d'indexation, canoniques dupliquées et freins Core Web Vitals sur les pages anglaises et françaises.",
+    "02 / BILINGUAL SEO": "02 / SEO BILINGUE",
+    "Pan-Canadian & Quebec Ranking": "Référencement Pancanadien & Québec",
+    "Native English and French keyword mapping—not machine translations—for Toronto, Montreal, and national commercial intent.": "Ciblage natif de mots-clés en anglais et en français—sans traduction automatique—pour Toronto, Montréal et l'intention nationale.",
+    "03 / PAID SEARCH": "03 / RECHERCHE PAYANTE",
+    "B2B Google Ads & LinkedIn": "Google Ads B2B & LinkedIn",
+    "High-intent search campaigns and dedicated landing pages engineered to lower cost-per-qualified-lead in CAD.": "Campagnes search à forte intention et pages dédiées pour réduire le coût par lead qualifié en CAD.",
+    "04 / ANALYTICS & CRO": "04 / ANALYTIQUE & CRO",
+    "Law 25 Compliant Attribution": "Attribution Conforme Loi 25",
+    "Privacy-safe server-side tracking and CRM attribution so every marketing dollar is tied to closed revenue.": "Suivi côté serveur respectueux de la vie privée et attribution CRM pour relier chaque dollar marketing au revenu.",
+    "Do you optimize separately for English Canada and French Quebec?": "Optimisez-vous séparément pour le Canada anglais et le Québec francophone ?",
+    "Yes. We research separate search volumes and buyer terminology for en-CA and fr-CA rather than translating keywords literally.": "Oui. Nous analysons séparément les volumes de recherche et la terminologie acheteur pour en-CA et fr-CA au lieu de traduire littéralement.",
+    "Is your analytics setup compliant with Quebec Law 25?": "Votre configuration analytique est-elle conforme à la Loi 25 du Québec ?",
+    "Yes. We configure consent-gated GA4 and server-side conversion tracking aligned with Law 25 and PIPEDA.": "Oui. Nous configurons GA4 conditionné au consentement et le suivi des conversions côté serveur selon la Loi 25 et la LPRPDE.",
+    "Eliminate manual CSV exports between your Canadian payroll, accounting, HRIS, and CRM platforms. We engineer idempotent REST/GraphQL pipelines with dead-letter queues and Canadian data residency.": "Supprimez les exports CSV manuels entre paie, comptabilité, SIRH et CRM canadiens. Nous concevons des pipelines REST/GraphQL idempotents avec files de rejeu et résidence des données au Canada.",
+    "Explore Canadian API architecture": "Explorer l'architecture API canadienne",
+    "View integration patterns": "Voir les modèles d'intégration",
+    "CANADA PIPELINE TELEMETRY": "TÉLÉMÉTRIE PIPELINE CANADA",
+    "Accounting & Tax": "Comptabilité & Taxes",
+    "QuickBooks · Xero · GST/QST": "QuickBooks · Xero · TPS/TVQ",
+    "HR & CRM": "RH & CRM",
+    "BambooHR · Workday · HubSpot": "BambooHR · Workday · HubSpot",
+    "REST · GRAPHQL · WEBHOOKS": "REST · GRAPHQL · WEBHOOKS",
+    "LATENCY": "LATENCE",
+    "UPTIME SLA": "SLA DISPONIBILITÉ",
+    "Resilient Connections Across Your Canadian Stack": "Connexions Résilientes Entre Vos Outils Canadiens",
+    "01 / CUSTOM API DESIGN": "01 / CONCEPTION D'API",
+    "OpenAPI & GraphQL Gateways": "Passerelles OpenAPI & GraphQL",
+    "Versioned, documented, and rate-limited APIs with OAuth 2.0 / mTLS security for internal and partner ecosystems.": "API versionnées, documentées et limitées en débit avec sécurité OAuth 2.0 / mTLS pour vos écosystèmes internes et partenaires.",
+    "02 / EVENT-DRIVEN SYNC": "02 / SYNC ÉVÉNEMENTIELLE",
+    "Webhooks & Message Queues": "Webhooks & Files de Messages",
+    "Idempotent event pipelines with retries and dead-letter replay so no CAD invoice or payroll run is ever lost.": "Pipelines événementiels idempotents avec reprises et rejeu pour qu'aucune facture CAD ni paie ne soit perdue.",
+    "03 / SAAS CONNECTORS": "03 / CONNECTEURS SAAS",
+    "QuickBooks, Xero, HRIS & CRM": "QuickBooks, Xero, SIRH & CRM",
+    "Bi-directional sync across QuickBooks Online, Xero, HRIS platforms, and Salesforce with tax-code accuracy.": "Synchronisation bidirectionnelle entre QuickBooks Online, Xero, SIRH et Salesforce avec exactitude fiscale.",
+    "04 / OBSERVABILITY": "04 / OBSERVABILITÉ",
+    "Alerting, Audit Logs & SLAs": "Alertes, Journaux d'Audit & SLA",
+    "End-to-end request tracing, schema validation, and instant Slack/email alerts if a third-party API degrades.": "Traçage complet des requêtes, validation de schémas et alertes Slack/e-mail instantanées en cas de dégradation.",
+    "Do integration logs stay inside Canada?": "Les journaux d'intégration restent-ils au Canada ?",
+    "Yes. Middleware workers, queues, and audit logs run inside AWS ca-central-1 (Montreal) for PIPEDA and Law 25 compliance.": "Oui. Les workers middleware, files et journaux d'audit tournent dans AWS ca-central-1 (Montréal) pour la conformité LPRPDE et Loi 25.",
+    "Keep mission-critical systems resilient, compliant, and cost-efficient. We deliver fractional CTO advisory, AWS Canada (Montreal) FinOps, PIPEDA / Law 25 security hardening, and SLA-backed support.": "Maintenez vos systèmes critiques résilients, conformes et rentables : conseil CTO fractionnel, FinOps AWS Canada (Montréal), durcissement LPRPDE / Loi 25 et support sous SLA.",
+    "Book a Canadian IT advisory call": "Réserver un appel conseil IT canadien",
+    "View support tiers": "Voir les niveaux de support",
+    "CANADA SUPPORT & GOVERNANCE": "SUPPORT & GOUVERNANCE CANADA",
+    "Cloud Hosting": "Hébergement Cloud",
+    "AWS Montreal IaC & FinOps": "AWS Montréal IaC & FinOps",
+    "Advisory & Operations": "Conseil & Exploitation",
+    "CAD Retainers & SLA Resolution": "Forfaits CAD & Résolution SLA",
+    "SLA-BACKED · EST/PST": "SOUS SLA · EST/PST",
+    "P1 RESPONSE": "RÉPONSE P1",
+    "Reliable Technical Leadership & Maintenance in Canada": "Leadership Technique & Maintenance Fiable au Canada",
+    "01 / ARCHITECTURE ADVISORY": "01 / CONSEIL ARCHITECTURE",
+    "Technology Roadmaps & Vendor Audits": "Feuilles de Route & Audits Fournisseurs",
+    "Objective build-vs-buy evaluations, technical due diligence, and stack consolidation aligned with Canadian budgets.": "Évaluations objectives make-or-buy, due diligence technique et consolidation alignées sur les budgets canadiens.",
+    "02 / CLOUD & DEVOPS": "02 / CLOUD & DEVOPS",
+    "Terraform · Docker · K8s": "Terraform · Docker · K8s",
+    "Terraform automation, environment parity, backup drills, and AWS ca-central-1 cost optimization.": "Automatisation Terraform, parité d'environnements, tests de sauvegarde et optimisation des coûts AWS ca-central-1.",
+    "03 / SECURITY POSTURE": "03 / POSTURE SÉCURITÉ",
+    "PIPEDA & Law 25 Hardening": "Durcissement LPRPDE & Loi 25",
+    "Dependency patching, least-privilege IAM, SSL/TLS enforcement, and Canadian data residency verification.": "Mises à jour de dépendances, IAM moindre privilège, SSL/TLS et vérification de résidence des données au Canada.",
+    "04 / ONGOING SUPPORT": "04 / SUPPORT CONTINU",
+    "CAD Monthly Retainer": "Forfait Mensuel CAD",
+    "Predictable monthly engineering hours for feature enhancements, upgrades, and rapid incident response.": "Heures d'ingénierie mensuelles prévisibles pour évolutions, mises à niveau et réponse rapide aux incidents.",
+    "Do your support retainers cover both Eastern and Pacific Canadian time zones?": "Vos forfaits couvrent-ils les fuseaux horaires Est et Pacifique du Canada ?",
+    "Yes. Our engineering and DevOps support windows span EST through PST with sub-30-minute P1 response SLAs.": "Oui. Nos fenêtres de support ingénierie et DevOps couvrent de l'EST au PST avec un SLA P1 inférieur à 30 minutes.",
+    "Can you audit our existing codebase and cloud spend before we commit?": "Pouvez-vous auditer notre code et nos dépenses cloud avant engagement ?",
+    "Yes. We start with a fixed-scope architecture and FinOps audit identifying immediate security and cost wins.": "Oui. Nous commençons par un audit d'architecture et FinOps au forfait identifiant les gains rapides de sécurité et de coûts."
+  };
+
+  // For France & Switzerland (native 'fr'): maps FR -> EN
+  var FR_TO_EN = {
+    "NAVHYN DIGITAL · FRANCE": "NAVHYN DIGITAL · FRANCE",
+    "NAVHYN DIGITAL · SUISSE": "NAVHYN DIGITAL · SWITZERLAND",
+    "NAVHYN DIGITAL · FRANCE · LOGICIELS": "NAVHYN DIGITAL · FRANCE · SOFTWARE",
+    "NAVHYN DIGITAL · FRANCE · MOBILE": "NAVHYN DIGITAL · FRANCE · MOBILE",
+    "NAVHYN DIGITAL · FRANCE · WEB & UI/UX": "NAVHYN DIGITAL · FRANCE · WEB & UI/UX",
+    "NAVHYN DIGITAL · FRANCE · MARKETING & SEO": "NAVHYN DIGITAL · FRANCE · MARKETING & SEO",
+    "NAVHYN DIGITAL · FRANCE · INTÉGRATION API": "NAVHYN DIGITAL · FRANCE · API INTEGRATION",
+    "NAVHYN DIGITAL · FRANCE · CONSEIL IT": "NAVHYN DIGITAL · FRANCE · IT CONSULTING",
+    "NAVHYN DIGITAL · SUISSE · LOGICIELS": "NAVHYN DIGITAL · SWITZERLAND · SOFTWARE",
+    "NAVHYN DIGITAL · SUISSE · MOBILE": "NAVHYN DIGITAL · SWITZERLAND · MOBILE",
+    "NAVHYN DIGITAL · SUISSE · WEB & UI/UX": "NAVHYN DIGITAL · SWITZERLAND · WEB & UI/UX",
+    "NAVHYN DIGITAL · SUISSE · MARKETING & SEO": "NAVHYN DIGITAL · SWITZERLAND · MARKETING & SEO",
+    "NAVHYN DIGITAL · SUISSE · INTÉGRATION API": "NAVHYN DIGITAL · SWITZERLAND · API INTEGRATION",
+    "NAVHYN DIGITAL · SUISSE · CONSEIL IT": "NAVHYN DIGITAL · SWITZERLAND · IT CONSULTING",
+    "Canada": "Canada",
+    "France": "France",
+    "Suisse": "Switzerland",
+    "USA": "USA",
+    "NAVHYN France": "NAVHYN France",
+    "NAVHYN Suisse": "NAVHYN Switzerland",
+    "Hub Digital France": "Digital France Hub",
+    "Hub Digital Suisse": "Digital Switzerland Hub",
+    "Logiciels": "Custom Software",
+    "Apps Mobiles": "Mobile Apps",
+    "Web & UI/UX": "Web & UI/UX",
+    "Marketing & SEO": "Marketing & SEO",
+    "Intégration API": "API Integration",
+    "Conseil IT": "IT Consulting",
+    "Cas d'usage": "Use Cases",
+    "Chiffrer votre projet": "Scope your project",
+    "Chiffrer votre app": "Scope your app",
+    "Lancer un projet web": "Start a web project",
+    "Demander un audit SEO": "Request SEO audit",
+    "Chiffrer une intégration": "Scope an integration",
+    "Planifier un point IT": "Schedule IT review",
+    "FRANCE · CONFORME RGPD & CNIL": "FRANCE · GDPR & CNIL READY",
+    "SUISSE · CONFORME nLPD & FINMA": "SWITZERLAND · FADP (nLPD) & FINMA READY",
+    "Ingénierie Digitale & Croissance pour la France": "Digital Engineering & Growth for France",
+    "Solutions Digitales Adaptées aux Exigences Suisses": "Digital Solutions Built for Swiss Standards",
+    "Accompagnement des PME et ETI à Paris, Lyon, Bordeaux et Lille : logiciels métiers, interfaces adaptées à vos outils existants, hébergement UE et conformité RGPD.": "Supporting SMEs and mid-market firms in Paris, Lyon, Bordeaux, and Lille: custom business software, tailored UIs over your existing tools, EU hosting, and GDPR compliance.",
+    "Solutions digitales de haute précision pour Genève, Lausanne, Zurich et Bâle : logiciels métiers, hébergement souverain en Suisse, conformité nLPD et facturation en CHF.": "High-precision digital solutions for Geneva, Lausanne, Zurich, and Basel: custom business software, sovereign Swiss hosting, FADP (nLPD) compliance, and CHF billing.",
+    "Discuter de votre projet": "Discuss your project",
+    "Voir les cas d'usage": "View Use Cases",
+    "CADRE FRANCE & UE": "FRANCE & EU SPEC",
+    "ARCHITECTURE FRANCE & UE": "FRANCE & EU ARCHITECTURE",
+    "ARCHITECTURE SUISSE": "SWISS ARCHITECTURE",
+    "Hébergement Cloud": "Cloud Hosting",
+    "Hébergement UE": "EU Hosting",
+    "Hébergement Suisse": "Swiss Hosting",
+    "AWS eu-west-3 (Paris) / OVH": "AWS eu-west-3 (Paris) / OVH",
+    "AWS eu-central-2 (Zurich) / Infomaniak": "AWS eu-central-2 (Zurich) / Infomaniak",
+    "AWS Zurich / Infomaniak": "AWS Zurich / Infomaniak",
+    "Conformité": "Compliance",
+    "RGPD · CNIL": "GDPR · CNIL",
+    "nLPD · FINMA": "FADP (nLPD) · FINMA",
+    "nLPD · ISO 27001": "FADP · ISO 27001",
+    "nLPD · RGPD": "FADP · GDPR",
+    "nLPD · AWS Zurich": "FADP · AWS Zurich",
+    "nLPD": "FADP (nLPD)",
+    "Langues": "Languages",
+    "FR / EN / Multilingue": "FR / EN / Multilingual",
+    "Facturation": "Billing",
+    "EUR · Cession de droits": "EUR · Full IP Handover",
+    "EUR · IP 100%": "EUR · 100% IP",
+    "CHF · Contrat Suisse": "CHF · Swiss Contract",
+    "CHF · IP 100%": "CHF · 100% IP",
+    "6 Services for France": "6 Services for France",
+    "6 Services for Switzerland": "6 Services for Switzerland",
+    "NAVHYN Digital · Offre France": "NAVHYN Digital · France Services",
+    "NAVHYN Digital · Offre Suisse": "NAVHYN Digital · Switzerland Services",
+    "01 / LOGICIELS SUR MESURE · FRANCE": "01 / CUSTOM SOFTWARE · FRANCE",
+    "01 / LOGICIELS SUR MESURE · SUISSE": "01 / CUSTOM SOFTWARE · SWITZERLAND",
+    "Logiciels sur Mesure & Intégrations": "Custom Software & Integrations",
+    "Développement Logiciel & Intégrations": "Custom Software & Integrations",
+    "Développement Logiciel sur Mesure & Intégrations pour la France": "Custom Software Development & Integrations for France",
+    "Développement Logiciel sur Mesure & Intégrations pour la Suisse": "Custom Software Development & Integrations for Switzerland",
+    "Développement Logiciel sur Mesure & Intégrations API pour la France": "Custom Software & API Integrations for France",
+    "Ingénierie Logicielle & Intégrations API pour les Entreprises Suisses": "Software Engineering & API Integrations for Swiss Businesses",
+    "Portails métiers, ERP internes et interfaces sur mesure connectées à vos logiciels existants.": "Bespoke business portals, internal ERP tools, and custom UIs connected to your existing software.",
+    "Applications métiers sécurisées et interfaces front-end sur mesure pour vos progiciels existants.": "Secure business applications and custom frontend UIs for your existing enterprise software.",
+    "02 / APPLICATIONS MOBILES · FRANCE": "02 / MOBILE APPS · FRANCE",
+    "02 / APPLICATIONS MOBILES · SUISSE": "02 / MOBILE APPS · SWITZERLAND",
+    "Applications Mobiles (iOS & Android)": "Mobile Applications (iOS & Android)",
+    "Applications Mobiles (iOS & Android) pour la France": "Mobile Applications (iOS & Android) for France",
+    "Applications Mobiles (iOS & Android) pour la Suisse": "Mobile Applications (iOS & Android) for Switzerland",
+    "Applications natives et multiplateformes avec mode hors-ligne et authentification sécurisée.": "Native and cross-platform apps with offline mode and secure authentication.",
+    "Apps mobiles chiffrées avec authentification biométrique et déploiement privé ou public.": "Encrypted mobile apps with biometric login and private or public deployment.",
+    "03 / DESIGN WEB, UI/UX & RGAA · FRANCE": "03 / WEB DESIGN, UI/UX & RGAA · FRANCE",
+    "03 / WEB DESIGN, UI/UX & MULTILINGUE · SUISSE": "03 / WEB DESIGN, UI/UX & MULTILINGUAL · SWITZERLAND",
+    "Design Web, UI/UX & RGAA": "Web Design, UI/UX & RGAA",
+    "Web Design, UI/UX & Multilingue": "Web Design, UI/UX & Multilingual",
+    "Design Web, UI/UX & Développement Front-End pour la France": "Web Design, UI/UX & Frontend Engineering for France",
+    "Web Design, UI/UX & Développement Multilingue pour la Suisse": "Web Design, UI/UX & Multilingual Engineering for Switzerland",
+    "Interfaces accessibles RGAA, design systems et performance Core Web Vitals.": "RGAA-accessible interfaces, design systems, and Core Web Vitals performance.",
+    "Design systems suisses FR/DE/EN, accessibilité et performance Core Web Vitals.": "Swiss FR/DE/EN design systems, accessibility, and Core Web Vitals performance.",
+    "04 / MARKETING DIGITAL & SEO · FRANCE": "04 / DIGITAL MARKETING & SEO · FRANCE",
+    "04 / MARKETING DIGITAL & SEO · SUISSE": "04 / DIGITAL MARKETING & SEO · SWITZERLAND",
+    "Marketing Digital & SEO Technique": "Digital Marketing & Technical SEO",
+    "Marketing Digital & SEO Suisse": "Swiss Digital Marketing & SEO",
+    "Marketing Digital & SEO Technique pour la France": "Digital Marketing & Technical SEO for France",
+    "Marketing Digital & SEO Multilingue pour la Suisse": "Multilingual Digital Marketing & SEO for Switzerland",
+    "Référencement naturel francophone et international avec suivi des conversions CRM.": "French and international organic search with CRM conversion tracking.",
+    "Stratégie SEO multilingue (fr-CH, de-CH, en-CH) et attribution B2B mesurable.": "Multilingual SEO strategy (fr-CH, de-CH, en-CH) and measurable B2B attribution.",
+    "05 / INTÉGRATION API & SYSTÈMES · FRANCE": "05 / API & SYSTEM INTEGRATION · FRANCE",
+    "05 / INTÉGRATION API & ERP · SUISSE": "05 / API & ERP INTEGRATION · SWITZERLAND",
+    "Intégration API & Systèmes": "API & System Integration",
+    "Intégration API & ERP Suisses": "Swiss API & ERP Integration",
+    "Intégration API & Systèmes d'Entreprise pour la France": "API & Enterprise System Integration for France",
+    "Intégration API & ERP Suisses pour les Entreprises": "Swiss API & ERP Integration for Enterprises",
+    "Connexion fiable entre Pennylane, Sage, Silae, HubSpot, Salesforce et vos ERP.": "Reliable connections across Pennylane, Sage, Silae, HubSpot, Salesforce, and your ERPs.",
+    "Connecteurs robustes avec Bexio, Abacus, Odoo, SAP et vos systèmes bancaires.": "Robust connectors for Bexio, Abacus, Odoo, SAP, and your banking systems.",
+    "06 / CONSEIL IT & SUPPORT MCO · FRANCE": "06 / IT CONSULTING & MCO SUPPORT · FRANCE",
+    "06 / CONSEIL IT & GOUVERNANCE · SUISSE": "06 / IT CONSULTING & GOVERNANCE · SWITZERLAND",
+    "Conseil IT & Support Continu": "IT Consulting & Ongoing Support",
+    "Conseil IT & Gouvernance": "IT Consulting & Governance",
+    "Conseil IT & Maintien en Conditions Opérationnelles en France": "IT Consulting & Ongoing Maintenance in France",
+    "Conseil IT & Support SLA pour les Entreprises Suisses": "IT Consulting & SLA Support for Swiss Enterprises",
+    "Audits d'architecture, migration cloud UE et maintien en conditions opérationnelles.": "Architecture audits, EU cloud migration, and ongoing application maintenance.",
+    "Audits de sécurité, migration vers des datacenters suisses et support SLA dédié.": "Security audits, Swiss datacenter migration, and dedicated SLA support.",
+    "Découvrir": "Explore",
+    "Gouvernance France & RGPD": "France Governance & GDPR",
+    "Souveraineté Suisse & nLPD": "Swiss Sovereignty & FADP",
+    "Ingénierie & Souveraineté": "Engineering & Sovereignty",
+    "SÉCURITÉ": "SECURITY",
+    "Souveraineté": "Sovereignty",
+    "MARCHÉS": "MARKETS",
+    "PROPRIÉTÉ": "OWNERSHIP",
+    "IP 100%": "100% IP",
+    "France FAQ": "France FAQ",
+    "Switzerland FAQ": "Switzerland FAQ",
+    "Questions Fréquentes — France": "Frequently Asked Questions — France",
+    "Questions Fréquentes — Suisse": "Frequently Asked Questions — Switzerland",
+    "Questions Fréquentes": "Frequently Asked Questions",
+    "Les données sont-elles hébergées en France ou dans l'UE ?": "Is data hosted in France or the EU?",
+    "Les données restent-elles hébergées en Union Européenne ?": "Does data remain hosted in the European Union?",
+    "Oui. Nous déployons sur AWS eu-west-3 (Paris) ou OVHcloud avec accord de traitement des données (DPA) conforme RGPD et CNIL.": "Yes. We deploy on AWS eu-west-3 (Paris) or OVHcloud with a GDPR and CNIL-compliant DPA.",
+    "Oui. Nous déployons vos bases et applications sur des régions européennes (Paris eu-west-3, OVHcloud) avec DPA conforme RGPD.": "Yes. We deploy your databases and apps in European regions (Paris eu-west-3, OVHcloud) with a GDPR-compliant DPA.",
+    "La cession de propriété intellectuelle est-elle totale ?": "Is intellectual property ownership 100% transferred?",
+    "La propriété intellectuelle est-elle cédée en totalité ?": "Is intellectual property transferred in full?",
+    "Oui. Le code source, les maquettes et l'infrastructure sont cédés à 100 % à votre société française par contrat.": "Yes. Source code, designs, and infrastructure are 100% assigned to your French company by contract.",
+    "Oui. Le code source, les maquettes et les scripts d'infrastructure sont intégralement cédés à votre entreprise française dès la livraison.": "Yes. Source code, designs, and infrastructure scripts are assigned in full to your French company upon delivery.",
+    "Oui. Vous recevez 100 % des dépôts Git et des droits de propriété intellectuelle dès la mise en production.": "Yes. You receive 100% of Git repositories and IP rights upon production launch.",
+    "Intégrez-vous les bandeaux cookies conformes à la CNIL ?": "Do you implement CNIL-compliant cookie banners?",
+    "Oui. Nous déployons des gestionnaires de consentement légers respectant strictement les recommandations de la CNIL.": "Yes. We deploy lightweight consent managers strictly aligned with CNIL guidelines.",
+    "Hébergez-vous les données exclusivement en Suisse ?": "Do you host data exclusively in Switzerland?",
+    "L'hébergement reste-t-il exclusivement sur le territoire suisse ?": "Does hosting remain exclusively within Switzerland?",
+    "Oui. Nos architectures pour la Suisse privilégient Zurich (AWS eu-central-2) ou des hébergeurs suisses certifiés ISO 27001.": "Yes. Our Swiss architectures prioritize Zurich (AWS eu-central-2) or ISO 27001-certified Swiss hosts.",
+    "Oui. Nous privilégions AWS eu-central-2 (Zurich) ou des hébergeurs suisses certifiés ISO 27001 comme Infomaniak.": "Yes. We prioritize AWS eu-central-2 (Zurich) or ISO 27001-certified Swiss hosts such as Infomaniak.",
+    "Gérez-vous le multilinguisme français, allemand et anglais pour la Suisse ?": "Do you support French, German, and English multilingual sites for Switzerland?",
+    "Oui. Nous structurons les routes fr-CH, de-CH et en-CH avec un CMS headless fluide et des balises hreflang exactes.": "Yes. We structure fr-CH, de-CH, and en-CH routes with a seamless headless CMS and exact hreflang tags.",
+    "Vos développements respectent-ils la nouvelle LPD (nLPD) ?": "Do your builds comply with the Swiss FADP (nLPD)?",
+    "Vos développements répondent-ils aux exigences de la nLPD ?": "Do your developments meet Swiss FADP (nLPD) requirements?",
+    "Oui. Minimisation des données, journalisation des accès et chiffrement de bout en bout sont intégrés dès la conception.": "Yes. Data minimization, access logging, and end-to-end encryption are built in by design.",
+    "Oui. La journalisation des accès, le chiffrement et la gouvernance des données personnelles sont intégrés dès la conception.": "Yes. Access logging, encryption, and personal data governance are built in by design.",
+    "Logiciels sur mesure conformes RGPD, apps mobiles, web RGAA, API et SEO technique.": "GDPR-compliant custom software, mobile apps, RGAA web, APIs, and technical SEO.",
+    "Ingénierie logicielle suisse conforme nLPD, apps mobiles, web, API et SEO multilingue.": "FADP-compliant Swiss software engineering, mobile apps, web, APIs, and multilingual SEO.",
+    "Logiciels sur mesure, applications mobiles, web, API et SEO technique.": "Custom software, mobile apps, web engineering, APIs, and technical SEO.",
+    "Contact": "Contact",
+    "© 2026 NAVHYN Digital": "© 2026 NAVHYN Digital",
+    "Planifier un audit d'architecture": "Book an architecture review",
+    "Planifier un audit technique": "Book a technical audit",
+    "Voir les livrables": "Inspect deliverables",
+    "Design Systems": "Design Systems",
+    "Next.js · Astro · Tailwind": "Next.js · Astro · Tailwind",
+    "Progiciels": "Enterprise Apps",
+    "Pennylane · Sage · Silae": "Pennylane · Sage · Silae",
+    "Bexio · Abacus · Odoo · SAP": "Bexio · Abacus · Odoo · SAP",
+    "RGPD · Hébergement Paris": "GDPR · Paris Hosting",
+    "Core Capabilities": "Core Capabilities",
+    "Périmètre d'Ingénierie": "Core Engineering Scope",
+    "Des Logiciels Alignés sur vos Processus Métiers": "Software Aligned with Your Business Workflows",
+    "Logiciels Conçus pour l'Exigence Suisse": "Software Engineered for Swiss Standards",
+    "01 / PORTAILS MÉTIERS": "01 / BUSINESS PORTALS",
+    "01 / PORTAILS SÉCURISÉS": "01 / SECURE PORTALS",
+    "Portails Clients & Outils de Gestion": "Client Portals & Management Tools",
+    "Applications Métiers & Portails Clients": "Business Apps & Client Portals",
+    "Centralisez vos workflows, espaces clients sécurisés et circuits de validation multi-entités dans une interface unifiée.": "Centralize your workflows, secure client portals, and multi-entity approval flows in a unified interface.",
+    "Centralisez vos flux opérationnels, coffres-forts documentaires et validations multilingues (FR/DE/EN) en toute sécurité.": "Centralize operational workflows, document vaults, and multilingual (FR/DE/EN) approvals securely.",
+    "02 / CŒUR APPLICATIF": "02 / ENTERPRISE CORE",
+    "02 / CŒUR FINANCIER": "02 / FINANCIAL CORE",
+    "Modules ERP Internes & Facturation": "Internal ERP Modules & Invoicing",
+    "Modules Internes & Reporting CHF": "Internal Modules & CHF Reporting",
+    "Remplacez les fichiers Excel fragiles par des tableaux de bord RBAC, la facturation en EUR et des exports comptables fiables.": "Replace brittle spreadsheets with RBAC dashboards, EUR invoicing, and reliable accounting exports.",
+    "Tableaux de bord à accès restreint (RBAC), gestion multi-devises CHF/EUR et consolidation comptable automatisée.": "Role-based dashboards (RBAC), CHF/EUR multi-currency handling, and automated accounting consolidation.",
+    "03 / MODERNISATION": "03 / MODERNIZATION",
+    "03 / MIGRATION CLOUD": "03 / CLOUD MIGRATION",
+    "Refonte Applicative & Cloud Européen": "App Modernization & EU Cloud",
+    "Modernisation & Souveraineté des Données": "Modernization & Data Sovereignty",
+    "Transformez vos logiciels existants en architectures modulaires hébergées en France sans interrompre votre activité.": "Transform legacy software into modular architectures hosted in France with zero downtime.",
+    "Migrez vos systèmes historiques vers des microservices conteneurisés hébergés exclusivement en datacenters suisses.": "Migrate legacy systems to containerized microservices hosted exclusively in Swiss datacenters.",
+    "04 / CONFORMITÉ": "04 / COMPLIANCE",
+    "04 / SÉCURITÉ & nLPD": "04 / SECURITY & FADP",
+    "Sécurité RGPD, Tests & CI/CD": "GDPR Security, Tests & CI/CD",
+    "Conformité nLPD, Tests & CI/CD": "FADP Compliance, Tests & CI/CD",
+    "Minimisation des données, pistes d'audit complètes, chiffrement de bout en bout et remise intégrale des dépôts.": "Data minimization, full audit trails, end-to-end encryption, and complete repository handover.",
+    "Journalisation des accès, chiffrement AES-256, tests automatisés et cession intégrale du code source à votre entreprise.": "Access logging, AES-256 encryption, automated testing, and full source code assignment to your company.",
+    "Nous concevons des applications métiers, portails clients et surcouches UI modernes pour les PME et ETI à Paris, Lyon et Bordeaux—hébergés en Europe (Paris / OVHcloud) et conformes RGPD.": "We build business applications, client portals, and modern UI layers for SMEs and mid-market firms in Paris, Lyon, and Bordeaux—hosted in Europe (Paris / OVHcloud) and GDPR-compliant.",
+    "Ingénierie logicielle de haute précision pour Genève, Lausanne, Zurich et Bâle : portails sécurisés, automatisation métier et hébergement souverain en Suisse conforme nLPD.": "High-precision software engineering for Geneva, Lausanne, Zurich, and Basel: secure portals, workflow automation, and sovereign Swiss hosting compliant with FADP.",
+    "Services Associés pour la France": "Related Services for France",
+    "Services Associés pour la Suisse": "Related Services for Switzerland",
+    "Applications grand public, outils terrain ou portails collaborateurs : nous développons des applications natives Swift/Kotlin et multiplateformes React Native / Flutter conformes RGPD et CNIL.": "Consumer apps, field tools, or employee portals: we build native Swift/Kotlin and cross-platform React Native / Flutter apps compliant with GDPR and CNIL.",
+    "Conception d'applications mobiles haute sécurité pour les entreprises suisses : authentification biométrique, chiffrement local, hébergement en Suisse et conformité nLPD.": "High-security mobile app engineering for Swiss businesses: biometric authentication, local encryption, Swiss hosting, and FADP compliance.",
+    "Planifier un atelier mobile": "Book a mobile workshop",
+    "Échanger sur votre app mobile": "Discuss your mobile app",
+    "Voir les capacités mobiles": "View mobile capabilities",
+    "STACK MOBILE FRANCE": "FRANCE MOBILE STACK",
+    "STACK MOBILE SUISSE": "SWISS MOBILE STACK",
+    "Natif": "Native",
+    "SwiftUI · Jetpack Compose": "SwiftUI · Jetpack Compose",
+    "Multiplateforme": "Cross-Platform",
+    "React Native · Flutter": "React Native · Flutter",
+    "iOS 17+ · ANDROID 14+": "iOS 17+ · ANDROID 14+",
+    "STABILITÉ": "CRASH-FREE",
+    "Développement Mobile de Bout en Bout": "End-to-End Mobile Delivery",
+    "Fiabilité Mobile & Souveraineté des Données": "Mobile Reliability & Data Sovereignty",
+    "01 / NATIF IOS & ANDROID": "01 / NATIVE IOS & ANDROID",
+    "Performance Native & Biométrie": "Native Performance & Biometrics",
+    "Expérience Native & Biométrie": "Native UX & Biometrics",
+    "Interfaces fluides en Swift et Kotlin avec authentification biométrique, notifications push et sécurité renforcée.": "Fluid Swift and Kotlin interfaces with biometric login, push notifications, and hardened security.",
+    "Applications Swift et Kotlin avec FaceID/TouchID, stockage sécurisé dans le Keychain et performances optimales.": "Swift and Kotlin apps with FaceID/TouchID, secure Keychain storage, and optimal performance.",
+    "02 / MULTIPLATEFORME": "02 / CROSS-PLATFORM",
+    "Code Partagé, Rendu 60fps": "Shared Codebase, 60fps Feel",
+    "Déploiement iOS & Android Unifié": "Unified iOS & Android Deployment",
+    "Déployez simultanément sur iOS et Android via React Native ou Flutter tout en maîtrisant votre budget en EUR.": "Launch simultaneously on iOS and Android via React Native or Flutter while controlling your EUR budget.",
+    "Mutualisez le développement avec React Native ou Flutter tout en conservant une UX multilingue FR/DE/EN soignée.": "Share development with React Native or Flutter while keeping a polished FR/DE/EN multilingual UX.",
+    "03 / MODE HORS-LIGNE": "03 / OFFLINE MODE",
+    "03 / HORS-LIGNE SÉCURISÉ": "03 / SECURE OFFLINE",
+    "Synchronisation Terrain Résiliente": "Resilient Field Sync",
+    "Chiffrement Local & Sync API": "Local Encryption & API Sync",
+    "Stockage local chiffré et resynchronisation automatique pour vos équipes terrain, techniciens et commerciaux.": "Encrypted local storage and automatic resync for your field teams, technicians, and sales reps.",
+    "Base locale chiffrée AES-256 et synchronisation fiable avec vos serveurs hébergés à Zurich ou Genève.": "AES-256 encrypted local database and reliable sync with your servers hosted in Zurich or Geneva.",
+    "04 / PUBLICATION STORES": "04 / STORE RELEASE",
+    "04 / DISTRIBUTION": "04 / DISTRIBUTION",
+    "Conformité Stores & RGPD": "Store & GDPR Compliance",
+    "App Store, Play Store & MDM": "App Store, Play Store & MDM",
+    "Pipelines Fastlane automatisés, gestion du consentement CNIL, fiches stores en français et maintenance OS continue.": "Automated Fastlane pipelines, CNIL consent management, French store listings, and ongoing OS maintenance.",
+    "Publication publique sur les stores ou distribution privée en entreprise via MDM, avec suivi de télémétrie.": "Public store release or private enterprise distribution via MDM, with telemetry monitoring.",
+    "Gérez-vous la publication sur l'App Store et Google Play ?": "Do you handle App Store and Google Play publishing?",
+    "Oui. Nous prenons en charge les builds Fastlane, les certificats, la conformité RGPD des fiches stores et la validation Apple/Google.": "Yes. We handle Fastlane builds, certificates, GDPR store compliance, and Apple/Google review.",
+    "Le code source de l'application nous appartient-il ?": "Do we own the mobile app source code?",
+    "Les échanges mobiles sont-ils conformes à la nLPD ?": "Are mobile data exchanges compliant with FADP (nLPD)?",
+    "Oui. Certificat pinning, chiffrement TLS 1.3 et stockage des données en Suisse sont intégrés à l'architecture.": "Yes. Certificate pinning, TLS 1.3 encryption, and Swiss data storage are built into the architecture.",
+    "Pouvons-nous déployer l'application en interne sans passer par les stores publics ?": "Can we deploy the app internally without public app stores?",
+    "Oui. Nous configurons Apple Business Manager et Android Enterprise (MDM) pour une distribution privée en Suisse.": "Yes. We configure Apple Business Manager and Android Enterprise (MDM) for private distribution in Switzerland.",
+    "Nous associons des design systems rigoureux à un développement front-end sémantique et rapide—conçu pour l'accessibilité RGAA, des scores Lighthouse 95+ et la conversion B2B en France.": "We pair rigorous design systems with semantic, fast frontend engineering—built for RGAA accessibility, 95+ Lighthouse scores, and B2B conversion in France.",
+    "Design systems de précision et développement front-end multilingue (FR/DE/EN) pour les entreprises suisses—optimisés pour la vitesse, l'accessibilité WCAG AA et la souveraineté nLPD.": "Precision design systems and multilingual (FR/DE/EN) frontend engineering for Swiss companies—optimized for speed, WCAG AA accessibility, and FADP sovereignty.",
+    "Demander un audit UX & web": "Request a UX & web audit",
+    "Voir les livrables web": "Explore web deliverables",
+    "STANDARDS WEB FRANCE": "FRANCE WEB STANDARDS",
+    "STANDARDS WEB SUISSE": "SWISS WEB STANDARDS",
+    "Accessibilité": "Accessibility",
+    "RGAA · WCAG 2.1 AA": "RGAA · WCAG 2.1 AA",
+    "WCAG AA · nLPD": "WCAG AA · FADP",
+    "Frameworks": "Frameworks",
+    "Figma · Kits de Tokens": "Figma · Token Kits",
+    "Figma · Kits de Composants": "Figma · Component Kits",
+    "LIGHTHOUSE": "LIGHTHOUSE",
+    "Des Maquettes aux Plateformes Web en Production": "From Prototypes to Production Web Platforms",
+    "Interfaces Élégantes, Rapides et Multilingues": "Polished, Fast, Multilingual Interfaces",
+    "01 / ARCHITECTURE UI/UX": "01 / UI/UX ARCHITECTURE",
+    "Parcours Utilisateurs & Design Systems": "User Journeys & Design Systems",
+    "Parcours Clients & Design Systems": "Client Journeys & Design Systems",
+    "Architecture de l'information, prototypes interactifs et bibliothèques de composants réutilisables pour vos équipes.": "Information architecture, interactive prototypes, and reusable component libraries for your teams.",
+    "Maquettes haute fidélité et systèmes de composants pensés pour la clarté, la confiance et la conversion.": "High-fidelity designs and component systems engineered for clarity, trust, and conversion.",
+    "02 / DÉVELOPPEMENT": "02 / RESPONSIVE DEV",
+    "Code Sémantique & Accessibilité RGAA": "Semantic Code & RGAA Accessibility",
+    "Front-End Responsif & Accessible": "Responsive & Accessible Frontend",
+    "HTML sémantique, navigation clavier complète et interfaces responsives testées sur tous les écrans.": "Semantic HTML, full keyboard navigation, and responsive interfaces tested across every screen.",
+    "Code propre et sémantique, testé sur mobile, tablette et desktop avec respect strict des contrastes WCAG AA.": "Clean, semantic code tested across mobile, tablet, and desktop with strict WCAG AA contrast.",
+    "03 / PERFORMANCE SEO": "03 / SEO PERFORMANCE",
+    "03 / CORE WEB VITALS": "03 / CORE WEB VITALS",
+    "Core Web Vitals & Données Structurées": "Core Web Vitals & Structured Data",
+    "Vitesse & Données Structurées": "Speed & Structured Data",
+    "Temps de chargement inférieurs à la seconde, balisage JSON-LD et structure optimisée pour Google.fr.": "Sub-second load times, JSON-LD markup, and structure optimized for Google.fr.",
+    "Chargement instantané, balisage JSON-LD et hébergement possible sur serveurs suisses.": "Instant loading, JSON-LD markup, and optional hosting on Swiss servers.",
+    "04 / CMS & ÉDITORIAL": "04 / CMS & EDITORIAL",
+    "04 / MULTILINGUE": "04 / MULTILINGUAL",
+    "CMS Headless & Gestion de Contenu": "Headless CMS & Content Management",
+    "CMS Headless FR / DE / EN": "Headless CMS FR / DE / EN",
+    "Publiez facilement vos pages, cas clients et articles en français ou multilingue sans dépendre d'un développeur.": "Publish pages, case studies, and articles in French or multiple languages without relying on a developer.",
+    "Gestion centralisée de vos contenus en français, allemand et anglais avec balises hreflang dédiées à la Suisse.": "Centralized management of French, German, and English content with Swiss-dedicated hreflang tags.",
+    "Vos sites respectent-ils les critères d'accessibilité RGAA ?": "Do your websites meet RGAA accessibility criteria?",
+    "Oui. Contrastes, structure sémantique, attributs ARIA et navigation clavier sont vérifiés avant la mise en ligne.": "Yes. Contrast ratios, semantic structure, ARIA attributes, and keyboard navigation are verified before launch.",
+    "Peut-on héberger le site web en Suisse ?": "Can the website be hosted in Switzerland?",
+    "Oui. Vos sites statiques ou Next.js peuvent être déployés sur des datacenters suisses certifiés.": "Yes. Your static or Next.js sites can be deployed on certified Swiss datacenters.",
+    "Captez la demande B2B à forte intention sur Google.fr et à l'international grâce au SEO technique, à une stratégie éditoriale experte en français et à un suivi des conversions conforme CNIL.": "Capture high-intent B2B demand on Google.fr and internationally with technical SEO, expert French editorial strategy, and CNIL-compliant conversion tracking.",
+    "Dominez les requêtes B2B à forte valeur en Suisse romande, Suisse alémanique et à l'international grâce au SEO technique, au balisage hreflang (fr-CH, de-CH, en-CH) et à l'attribution CRM.": "Capture high-value B2B queries across French- and German-speaking Switzerland and internationally with technical SEO, hreflang (fr-CH, de-CH, en-CH), and CRM attribution.",
+    "Réserver un audit SEO France": "Book a France SEO audit",
+    "Réserver un audit SEO Suisse": "Book a Swiss SEO audit",
+    "Voir le périmètre croissance": "Explore growth scope",
+    "RECHERCHE & ATTRIBUTION": "SEARCH & ATTRIBUTION",
+    "RECHERCHE & ATTRIBUTION CH": "CH SEARCH & ATTRIBUTION",
+    "Acquisition": "Acquisition",
+    "Search Ads · Attribution CRM": "Search Ads · CRM Attribution",
+    "Search Ads · CRM Attribution": "Search Ads · CRM Attribution",
+    "GOOGLE.FR · SCHEMA · CNIL": "GOOGLE.FR · SCHEMA · CNIL",
+    "GOOGLE.CH · HREFLANG": "GOOGLE.CH · HREFLANG",
+    "INDEXATION": "INDEX HEALTH",
+    "HREFLANG": "HREFLANG",
+    "Croissance Organique & Génération de Leads Mesurable": "Measurable Organic Growth & Lead Generation",
+    "Visibilité B2B sur l'Ensemble du Marché Suisse": "B2B Visibility Across the Entire Swiss Market",
+    "01 / SEO TECHNIQUE": "01 / TECHNICAL SEO",
+    "Indexation, Vitesse & Données Structurées": "Crawlability, Speed & Schema",
+    "Performance, Indexation & Schema": "Speed, Indexation & Schema",
+    "Correction des freins au crawl, gestion des canoniques, optimisation Core Web Vitals et balisage JSON-LD.": "Fix crawl bottlenecks, canonicals, Core Web Vitals, and JSON-LD structured data.",
+    "Optimisation du crawl, des Core Web Vitals et des données structurées JSON-LD pour Google.ch.": "Crawl, Core Web Vitals, and JSON-LD structured data optimization for Google.ch.",
+    "02 / SEO INTERNATIONAL": "02 / INTERNATIONAL SEO",
+    "02 / SEO MULTILINGUE": "02 / MULTILINGUAL SEO",
+    "Positionnement France & Export": "France & Export Positioning",
+    "Stratégie Suisse Romande & Alémanique": "Romandy & German-Speaking Strategy",
+    "Ciblage des requêtes commerciales en France (fr-FR) et déploiement hreflang pour votre expansion européenne ou nord-américaine.": "Target commercial queries in France (fr-FR) and deploy hreflang for European or North American expansion.",
+    "Ciblage distinct des mots-clés en français, allemand et anglais avec gouvernance hreflang sans duplication.": "Distinct keyword targeting in French, German, and English with duplicate-free hreflang governance.",
+    "03 / ACQUISITION PAYANTE": "03 / PAID SEARCH",
+    "03 / CAMPAGNES B2B": "03 / B2B CAMPAIGNS",
+    "Campagnes Search & LinkedIn B2B": "B2B Search & LinkedIn Campaigns",
+    "Google Ads & LinkedIn Suisse": "Swiss Google Ads & LinkedIn",
+    "Pages d'atterrissage dédiées et campagnes ciblées pour réduire le coût d'acquisition par lead qualifié en EUR.": "Dedicated landing pages and targeted campaigns to lower cost-per-qualified-lead in EUR.",
+    "Campagnes ciblées par canton ou secteur avec pages d'atterrissage optimisées pour le marché suisse.": "Canton- or industry-targeted campaigns with landing pages optimized for the Swiss market.",
+    "04 / ANALYTICS & CRO": "04 / ANALYTICS & CRO",
+    "04 / ANALYTICS & nLPD": "04 / ANALYTICS & FADP",
+    "Mesure d'Audience Conforme CNIL": "CNIL-Compliant Analytics",
+    "Suivi des Conversions Conforme nLPD": "FADP-Compliant Conversion Tracking",
+    "Suivi des conversions fiable, tests A/B et intégration CRM (HubSpot, Salesforce) respectant le cadre RGPD/CNIL.": "Reliable conversion tracking, A/B testing, and CRM integration (HubSpot, Salesforce) respecting GDPR/CNIL.",
+    "Attribution fiable vers votre CRM (HubSpot, Salesforce, Bexio) dans le strict respect de la nLPD.": "Reliable attribution into your CRM (HubSpot, Salesforce, Bexio) in strict compliance with FADP.",
+    "Comment gérez-vous la conformité CNIL pour le suivi des conversions ?": "How do you handle CNIL compliance for conversion tracking?",
+    "Nous déployons des configurations respectueuses du consentement et des solutions server-side ou exemptées CNIL selon votre stack.": "We deploy consent-respecting setups and server-side or CNIL-exempted analytics depending on your stack.",
+    "Travaillez-vous sur la rédaction de contenus SEO B2B en français ?": "Do you write B2B SEO content in French?",
+    "Oui. Nous structurons des cocons sémantiques et des pages services rédigés directement pour les décideurs français.": "Yes. We build semantic topic clusters and service pages written directly for French decision-makers.",
+    "Comment évitez-vous la cannibalisation entre la Suisse romande, la France et la Suisse alémanique ?": "How do you prevent cannibalization between Romandy, France, and German-speaking Switzerland?",
+    "Grâce à une architecture d'URLs claire et des balises hreflang réciproques (fr-CH, fr-FR, de-CH) adaptées aux intentions locales.": "Through clear URL architecture and reciprocal hreflang tags (fr-CH, fr-FR, de-CH) tailored to local intent.",
+    "Les budgets publicitaires et honoraires sont-ils facturés en CHF ?": "Are ad budgets and retainers billed in CHF?",
+    "Oui, la facturation et les rapports de ROI sont établis en CHF.": "Yes, invoicing and ROI reporting are provided in CHF.",
+    "Supprimez les imports CSV manuels et les silos de données. Nous connectons vos outils français (Pennylane, Sage, Silae, HubSpot, ERP) via des flux REST/GraphQL idempotents et supervisés en UE.": "Eliminate manual CSV imports and data silos. We connect your French tools (Pennylane, Sage, Silae, HubSpot, ERP) via idempotent REST/GraphQL pipelines monitored in the EU.",
+    "Connectez Bexio, Abacus, Odoo, SAP, vos portails clients et vos systèmes bancaires via des passerelles REST/GraphQL chiffrées, idempotentes et hébergées en Suisse selon la nLPD.": "Connect Bexio, Abacus, Odoo, SAP, client portals, and banking systems via encrypted, idempotent REST/GraphQL gateways hosted in Switzerland under FADP.",
+    "Planifier un audit d'intégration": "Book an integration audit",
+    "Étudier votre architecture API": "Explore your API architecture",
+    "Voir les modèles d'intégration": "View integration patterns",
+    "TÉLÉMÉTRIE PIPELINE FRANCE": "FRANCE PIPELINE TELEMETRY",
+    "TÉLÉMÉTRIE PIPELINE SUISSE": "SWISS PIPELINE TELEMETRY",
+    "Compta & Paie FR": "French Accounting & Payroll",
+    "ERP & Compta CH": "Swiss ERP & Accounting",
+    "CRM & Paiement": "CRM & Payments",
+    "CRM & Finance": "CRM & Finance",
+    "HubSpot · Salesforce · Stripe": "HubSpot · Salesforce · Stripe",
+    "Salesforce · Stripe · ISO 20022": "Salesforce · Stripe · ISO 20022",
+    "REST · GRAPHQL · WEBHOOKS": "REST · GRAPHQL · WEBHOOKS",
+    "LATENCE": "LATENCY",
+    "DISPONIBILITÉ": "UPTIME SLA",
+    "Des Flux Fiables Entre Tous vos Outils Métiers": "Reliable Pipelines Across All Your Business Tools",
+    "Interconnexion Sécurisée de Votre Écosystème": "Secure Interconnection Across Your Ecosystem",
+    "01 / CONCEPTION D'API": "01 / CUSTOM API DESIGN",
+    "Passerelles OpenAPI & GraphQL": "OpenAPI & GraphQL Gateways",
+    "API documentées, limitées en débit et protégées par OAuth 2.0 / mTLS pour vos partenaires et services internes.": "Documented, rate-limited APIs secured with OAuth 2.0 / mTLS for partners and internal services.",
+    "API versionnées, documentées et sécurisées par OAuth 2.0 / mTLS pour vos applications internes et partenaires.": "Versioned, documented APIs secured with OAuth 2.0 / mTLS for internal and partner applications.",
+    "02 / FLUX ÉVÉNEMENTIELS": "02 / EVENT-DRIVEN SYNC",
+    "02 / ÉVÉNEMENTS TEMPS RÉEL": "02 / REAL-TIME EVENTS",
+    "Webhooks & Files de Rejeu": "Webhooks & Replay Queues",
+    "Webhooks & Files de Messages": "Webhooks & Message Queues",
+    "Pipelines événementiels avec clés d'idempotence, reprises automatiques et files de rejeu sans perte de données.": "Event-driven pipelines with idempotency keys, automatic retries, and dead-letter replay with zero data loss.",
+    "Chaque flux utilise des clés d'idempotence, une validation stricte des schémas et une file de rejeu (DLQ) supervisée.": "Every flow uses idempotency keys, strict schema validation, and a monitored dead-letter queue (DLQ).",
+    "03 / CONNECTEURS SAAS": "03 / SAAS CONNECTORS",
+    "03 / CONNECTEURS SUISSES": "03 / SWISS CONNECTORS",
+    "Pennylane, Sage, Silae & CRM": "Pennylane, Sage, Silae & CRM",
+    "Bexio, Abacus, Odoo & SAP": "Bexio, Abacus, Odoo & SAP",
+    "Synchronisation bidirectionnelle entre votre paie/comptabilité française, votre CRM et vos bases internes.": "Bi-directional sync across French payroll/accounting, your CRM, and internal databases.",
+    "Synchronisation bidirectionnelle fiable entre vos ERP suisses, vos plateformes RH et vos portails clients.": "Reliable bi-directional sync across Swiss ERPs, HR platforms, and client portals.",
+    "04 / OBSERVABILITÉ": "04 / OBSERVABILITY",
+    "Traçabilité, Logs & Alerting": "Tracing, Logs & Alerting",
+    "Alertes, Journaux d'Audit & SLA": "Alerting, Audit Logs & SLAs",
+    "Traçabilité complète des requêtes, validation des schémas et alertes immédiates en cas d'anomalie.": "End-to-end request tracing, schema validation, and instant alerts on anomalies.",
+    "Journalisation conforme nLPD, validation des schémas et alertes en temps réel en cas de latence tierce.": "FADP-compliant logging, schema validation, and real-time alerts on third-party latency.",
+    "Connectez-vous des outils français comme Pennylane, Sage ou Silae ?": "Do you connect French tools like Pennylane, Sage, or Silae?",
+    "Oui. Nous développons des connecteurs robustes avec les API de Pennylane, Sage, Silae, Cegid, HubSpot et Salesforce.": "Yes. We build robust connectors for Pennylane, Sage, Silae, Cegid, HubSpot, and Salesforce APIs.",
+    "Avez-vous l'expérience des ERP suisses comme Bexio et Abacus ?": "Do you have experience with Swiss ERPs like Bexio and Abacus?",
+    "Oui. Nous intégrons Bexio, Abacus, Odoo, SAP ainsi que les flux de paiement suisses (QR-factures, ISO 20022).": "Yes. We integrate Bexio, Abacus, Odoo, SAP, and Swiss payment flows (QR-bills, ISO 20022).",
+    "Les middlewares d'intégration peuvent-ils tourner uniquement en Suisse ?": "Can integration middleware run exclusively in Switzerland?",
+    "Oui. Tous les workers, files de messages et journaux sont déployables à Zurich ou chez un hébergeur suisse.": "Yes. All workers, message queues, and logs can be deployed in Zurich or with a Swiss host.",
+    "Comment garantissez-vous qu'aucune facture ou écriture n'est dupliquée ?": "How do you guarantee no invoice or ledger entry is duplicated?",
+    "Traitement asynchrone idempotent garantissant l'intégrité de chaque écriture comptable en CHF ou EUR.": "Idempotent asynchronous processing guaranteeing the integrity of every CHF or EUR accounting entry.",
+    "Sécurisez et optimisez vos systèmes critiques. Nous accompagnons les entreprises françaises sur l'architecture cloud UE, le DevOps, la sécurité RGPD/CNIL et la maintenance applicative sous SLA.": "Secure and optimize your mission-critical systems. We support French companies on EU cloud architecture, DevOps, GDPR/CNIL security, and SLA-backed maintenance.",
+    "Garantissez la résilience et la souveraineté de votre SI. Conseil en architecture, migration vers des datacenters suisses, durcissement nLPD / ISO 27001 et support continu facturé en CHF.": "Ensure IT resilience and sovereignty. Architecture advisory, migration to Swiss datacenters, FADP / ISO 27001 hardening, and ongoing support billed in CHF.",
+    "Réserver un appel conseil IT": "Book an IT advisory call",
+    "Planifier un appel conseil IT": "Book an IT advisory call",
+    "Voir les niveaux de support": "View support tiers",
+    "SUPPORT & GOUVERNANCE FRANCE": "FRANCE SUPPORT & GOVERNANCE",
+    "SUPPORT & GOUVERNANCE SUISSE": "SWISS SUPPORT & GOVERNANCE",
+    "Cloud & DevOps": "Cloud & DevOps",
+    "Cloud Suisse": "Swiss Cloud",
+    "Infrastructure-as-Code & FinOps UE": "EU Infrastructure-as-Code & FinOps",
+    "Infrastructure-as-Code & FinOps": "Infrastructure-as-Code & FinOps",
+    "Conseil & Exploitation": "Advisory & Operations",
+    "Conseil & Exploitation Suisse": "Swiss Advisory & Operations",
+    "Forfaits MCO en EUR": "EUR Maintenance Retainers",
+    "Forfaits SLA en CHF": "CHF SLA Retainers",
+    "SLA · HEURES CET": "SLA · CET HOURS",
+    "RÉPONSE P1": "P1 RESPONSE",
+    "Pilotage Technique & Maintenance Applicative Fiable": "Reliable Technical Leadership & App Maintenance",
+    "Gouvernance Technique & Continuité d'Activité": "Technical Governance & Business Continuity",
+    "01 / CONSEIL ARCHITECTURE": "01 / ARCHITECTURE ADVISORY",
+    "01 / ARCHITECTURE IT": "01 / IT ARCHITECTURE",
+    "Schémas Directeurs & Audits": "Roadmaps & Technical Audits",
+    "Feuilles de Route & Audits": "Roadmaps & Audits",
+    "Arbitrages make-or-buy, due diligence technique et plans de rationalisation adaptés à vos budgets en EUR.": "Objective make-or-buy evaluations, technical due diligence, and rationalization plans aligned with EUR budgets.",
+    "Évaluations objectives, audits de dette technique et modernisation alignée sur les standards suisses.": "Objective evaluations, technical debt audits, and modernization aligned with Swiss standards.",
+    "02 / CLOUD & DEVOPS": "02 / CLOUD & DEVOPS",
+    "02 / CLOUD SOUVERAIN": "02 / SOVEREIGN CLOUD",
+    "Terraform · Docker · K8s": "Terraform · Docker · K8s",
+    "Terraform · Zurich · Infomaniak": "Terraform · Zurich · Infomaniak",
+    "Déploiements automatisés, plans de reprise d'activité et réduction des coûts sur AWS Paris ou OVHcloud.": "Automated deployments, disaster recovery plans, and cost reduction on AWS Paris or OVHcloud.",
+    "Automatisation Terraform, tests de sauvegarde et optimisation des coûts sur AWS Zurich ou hébergeurs suisses.": "Terraform automation, backup drills, and cost optimization on AWS Zurich or Swiss hosts.",
+    "03 / CYBERSÉCURITÉ": "03 / CYBERSECURITY",
+    "Durcissement & Conformité RGPD": "Hardening & GDPR Compliance",
+    "Durcissement & Contrôle d'Accès": "Hardening & Access Control",
+    "Mises à jour de sécurité, gestion stricte des accès IAM, chiffrement TLS et audits de vulnérabilités.": "Security patching, strict IAM access controls, TLS encryption, and vulnerability audits.",
+    "Politiques IAM strictes, chiffrement des sauvegardes en Suisse et conformité continue avec la nLPD.": "Strict IAM policies, encrypted Swiss backups, and continuous FADP compliance.",
+    "04 / SUPPORT MCO": "04 / ONGOING SUPPORT",
+    "04 / SUPPORT CONTINU": "04 / ONGOING SUPPORT",
+    "Forfaits Mensuels & Résolution SLA": "Monthly Retainers & SLA Resolution",
+    "Contrats de Maintenance CHF": "CHF Maintenance Contracts",
+    "Enveloppe mensuelle dédiée aux évolutions, mises à jour critiques et résolution rapide des incidents.": "Monthly engineering allocation for enhancements, critical updates, and rapid incident response.",
+    "Heures d'ingénierie prévisibles pour vos évolutions, montées de version et astreintes incident.": "Predictable engineering hours for enhancements, upgrades, and incident response.",
+    "Proposez-vous des contrats de MCO (Maintien en Conditions Opérationnelles) ?": "Do you offer ongoing maintenance (MCO / SLA) contracts?",
+    "Oui. Nos forfaits mensuels en EUR incluent la supervision, les correctifs de sécurité et des évolutions produit.": "Yes. Our monthly EUR retainers include monitoring, security patches, and product enhancements.",
+    "Pouvez-vous reprendre la maintenance d'une application développée par un autre prestataire ?": "Can you take over maintenance of an app built by another vendor?",
+    "Oui. Nous réalisons d'abord un audit technique complet du code et de l'infrastructure avant de prendre le relais sous SLA.": "Yes. We first run a full technical audit of the codebase and infrastructure before taking over under SLA.",
+    "Vos contrats de support incluent-ils des engagements de temps de réponse (SLA) ?": "Do your support contracts include response-time SLAs?",
+    "Oui, avec une prise en charge des incidents critiques P1 en moins de 30 minutes aux heures ouvrables suisses.": "Yes, with critical P1 incident response under 30 minutes during Swiss business hours.",
+    "Aidez-vous à migrer des applications existantes vers des serveurs en Suisse ?": "Do you help migrate existing applications to Swiss servers?",
+    "Oui. Nous orchestrons des migrations sans coupure vers AWS Zurich ou des datacenters suisses certifiés ISO 27001.": "Yes. We orchestrate zero-downtime migrations to AWS Zurich or ISO 27001-certified Swiss datacenters.",
+    "FR/DE/EN": "FR/DE/EN",
+    "fr-CH · de-CH · en-CH": "fr-CH · de-CH · en-CH",
+    "Schema · Hreflang · Sitemaps": "Schema · Hreflang · Sitemaps",
+    "OWASP · IAM · Sauvegardes UE": "OWASP · IAM · EU Backups",
+    "OWASP · IAM · Sauvegardes CH": "OWASP · IAM · CH Backups",
+    "Cocons Sémantiques FR": "French Topic Clusters",
+    "Hreflang fr-CH / de-CH": "Hreflang fr-CH / de-CH",
+    "Contenu B2B": "B2B Content",
+    "Écosystème": "Ecosystem",
+    "Maintenance": "Maintenance",
+    "Déploiement": "Deployment",
+    "Stores Publics · MDM Privé": "Public Stores · Private MDM",
+    "RBAC · Chiffrement AES-256": "RBAC · AES-256 Encryption",
+    "SEO Suisse": "Swiss SEO",
+    "SEO Technique": "Technical SEO",
+    "Design & Front-End": "Design & Frontend",
+    "Design & Front-End Suisse": "Swiss Design & Frontend",
+    "Ingénierie Mobile": "Mobile Engineering",
+    "Ingénierie Mobile Suisse": "Swiss Mobile Engineering",
+    "Ingénierie d'Intégration": "Integration Engineering",
+    "Ingénierie d'Intégration Suisse": "Swiss Integration Engineering",
+    "Acquisition & Visibilité": "Acquisition & Visibility",
+    "Acquisition & Visibilité Suisse": "Swiss Acquisition & Visibility"
+  };
+
+  var dict = isCanada ? EN_TO_FR : FR_TO_EN;
+  var textNodes = [];
+  var captured = false;
+
+  function captureTextNodes() {
+    if (captured) return;
+    captured = true;
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
+    var node;
+    while ((node = walker.nextNode())) {
+      var parent = node.parentElement;
+      if (!parent) continue;
+      var tag = parent.tagName;
+      if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'NOSCRIPT') continue;
+      if (parent.closest && parent.closest('[aria-label="Language switcher"]')) continue;
+      if (parent.classList && parent.classList.contains('material-symbols-outlined')) continue;
+      var raw = node.nodeValue;
+      var trimmed = raw.replace(/\s+/g, ' ').trim();
+      if (!trimmed || trimmed.length <= 1) continue;
+      if (dict[trimmed]) {
+        textNodes.push({ node: node, original: raw, trimmed: trimmed });
+      }
+    }
+  }
+
+  function updateButtons(lang) {
+    var enBtn = document.getElementById('btn-lang-en');
+    var frBtn = document.getElementById('btn-lang-fr');
+    var activeClass = 'px-2 py-0.5 rounded-sm font-mono text-label-sm bg-dark-secondary text-dark-on-secondary font-bold transition-colors';
+    var inactiveClass = 'px-2 py-0.5 rounded-sm font-mono text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors';
+    if (enBtn) enBtn.className = lang === 'en' ? activeClass : inactiveClass;
+    if (frBtn) frBtn.className = lang === 'fr' ? activeClass : inactiveClass;
+  }
+
+  window.setLang = function (lang) {
+    var target = (lang === 'en' || lang === 'fr') ? lang : nativeLang;
+    try { localStorage.setItem('navhyn_lang', target); } catch (e) {}
+    captureTextNodes();
+
+    if (target === nativeLang) {
+      for (var i = 0; i < textNodes.length; i++) {
+        textNodes[i].node.nodeValue = textNodes[i].original;
+      }
+    } else {
+      for (var j = 0; j < textNodes.length; j++) {
+        var item = textNodes[j];
+        var translated = dict[item.trimmed];
+        if (translated) {
+          var lead = item.original.match(/^\s*/)[0];
+          var trail = item.original.match(/\s*$/)[0];
+          item.node.nodeValue = lead + translated + trail;
+        }
+      }
+    }
+
+    document.documentElement.lang = target === 'fr'
+      ? (isCanada ? 'fr-CA' : (/\/digital-ch|\/digital-switzerland/i.test(window.location.pathname) ? 'fr-CH' : 'fr-FR'))
+      : (isCanada ? 'en-CA' : (/\/digital-ch|\/digital-switzerland/i.test(window.location.pathname) ? 'en-CH' : 'en-FR'));
+
+    updateButtons(target);
+  };
+
+  function init() {
+    var params = new URLSearchParams(window.location.search);
+    var urlLang = params.get('lang');
+    var stored = null;
+    try { stored = localStorage.getItem('navhyn_lang'); } catch (e) {}
+    var initial = (urlLang === 'en' || urlLang === 'fr')
+      ? urlLang
+      : ((stored === 'en' || stored === 'fr') ? stored : nativeLang);
+    window.setLang(initial);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+
+
+</body></html>

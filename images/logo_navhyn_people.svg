@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="NAVHYN People">
+  <defs>
+    <!-- Clean knockout mask so the gold arch crosses over the navy arch cleanly on any background -->
+    <mask id="arch-crossover-mask">
+      <rect width="960" height="300" fill="white"/>
+      <path d="M 114 246 L 114 166 C 114 126, 152 108, 195 108 C 214 108, 236 120, 236 164" fill="none" stroke="black" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+
+  <!-- Left Icon: Interlocking Two-Person Arch Monogram -->
+  <g fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left Person (Navy) -->
+    <circle cx="95" cy="68" r="21" stroke="#071629"/>
+    <path d="M 74 246 L 74 196 L 54 196 L 54 164 C 54 120, 86 108, 114 114" stroke="#071629"/>
+    <path d="M 114 114 C 148 122, 176 144, 176 184 L 176 246" stroke="#071629" mask="url(#arch-crossover-mask)"/>
+
+    <!-- Right Person (Gold) -->
+    <circle cx="195" cy="68" r="21" stroke="#B4863E"/>
+    <path d="M 216 246 L 216 196 L 236 196 L 236 164 C 236 120, 204 108, 176 114 C 142 122, 114 144, 114 184 L 114 246" stroke="#B4863E"/>
+  </g>
+
+  <!-- Right Wordmark: NAVHYN -->
+  <g fill="none" stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter">
+    <!-- N -->
+    <path d="M 315 142 L 315 62 L 385 142 L 385 62" stroke="#071629"/>
+    <!-- A (pointed geometric apex) -->
+    <path d="M 418 142 L 454 62 L 490 142" stroke="#071629"/>
+    <!-- V -->
+    <path d="M 520 62 L 556 142 L 592 62" stroke="#071629"/>
+    <!-- H -->
+    <path d="M 625 62 L 625 142 M 695 62 L 695 142 M 625 102 L 695 102" stroke="#071629"/>
+    <!-- Y (navy left + stem, gold right diagonal) -->
+    <path d="M 728 62 L 763 106 L 763 142" stroke="#071629"/>
+    <path d="M 798 62 L 770 97" stroke="#B4863E"/>
+    <!-- N -->
+    <path d="M 830 142 L 830 62 L 900 142 L 900 62" stroke="#071629"/>
+  </g>
+
+  <!-- Gold Horizontal Rule -->
+  <line x1="310" y1="168" x2="905" y2="168" stroke="#B4863E" stroke-width="3.5"/>
+
+  <!-- Sub-brand Wordmark: PEOPLE -->
+  <g fill="none" stroke="#071629" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- P -->
+    <path d="M 315 244 L 315 194 L 336 194 C 349 194, 349 221, 336 221 L 315 221"/>
+    <!-- E -->
+    <path d="M 456 194 L 424 194 L 424 244 L 456 244 M 424 219 L 451 219"/>
+    <!-- O -->
+    <path d="M 553 194 C 569 194, 576 205, 576 219 C 576 233, 569 244, 553 244 C 537 244, 530 233, 530 219 C 530 205, 537 194, 553 194 Z"/>
+    <!-- P -->
+    <path d="M 652 244 L 652 194 L 673 194 C 686 194, 686 221, 673 221 L 652 221"/>
+    <!-- L -->
+    <path d="M 762 194 L 762 244 L 794 244"/>
+    <!-- E -->
+    <path d="M 900 194 L 868 194 L 868 244 L 900 244 M 868 219 L 895 219"/>
+  </g>
+</svg>
