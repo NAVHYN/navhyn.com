@@ -1,60 +1,60 @@
 (function () {
   var COUNTRY_HOME = {
-    ca: '../canada-home/CanadaHome.html',
-    'ca-fr': '../canada-home/CanadaHomeFr.html',
-    fr: '../france-home/FranceHome.html',
-    'fr-en': '../france-home/FranceHomeEn.html',
-    ch: '../switzerland-home/SwitzerlandHome.html',
-    'ch-en': '../switzerland-home/SwitzerlandHomeEn.html',
-    us: '../usa-home/UsaHome.html'
+    ca: '/canada-home/CanadaHome',
+    'ca-fr': '/canada-home/CanadaHomeFr',
+    fr: '/france-home/FranceHome',
+    'fr-en': '/france-home/FranceHomeEn',
+    ch: '/switzerland-home/SwitzerlandHome',
+    'ch-en': '/switzerland-home/SwitzerlandHomeEn',
+    us: '/usa-home/UsaHome'
   };
 
   var COUNTRY_EOR = {
-    ca: '../service-eor/ServiceEor.html',
-    fr: '../france-service-eor/FranceServiceEor.html',
-    ch: '../switzerland-service-eor/SwitzerlandServiceEor.html',
-    us: '../us-service-eor/UsServiceEor.html'
+    ca: '/service-eor/ServiceEor',
+    fr: '/france-service-eor/FranceServiceEor',
+    ch: '/switzerland-service-eor/SwitzerlandServiceEor',
+    us: '/us-service-eor/UsServiceEor'
   };
 
   var COUNTRY_DIGITAL_HUB = {
-    ca: '../digital-canada/DigitalCanada.html',
-    fr: '../digital-france/DigitalFrance.html',
-    ch: '../digital-switzerland/DigitalSwitzerland.html',
-    us: '../digital-usa/DigitalUsa.html'
+    ca: '/digital-canada/DigitalCanada',
+    fr: '/digital-france/DigitalFrance',
+    ch: '/digital-switzerland/DigitalSwitzerland',
+    us: '/digital-usa/DigitalUsa'
   };
 
   var DIGITAL_SERVICE_MAP = {
     ca: {
-      'digital-service-software/DigitalServiceSoftware.html': 'digital-ca-software/DigitalCaSoftware.html',
-      'digital-service-mobile/DigitalServiceMobile.html': 'digital-ca-mobile/DigitalCaMobile.html',
-      'digital-service-web-ux/DigitalServiceWebUx.html': 'digital-ca-web-ux/DigitalCaWebUx.html',
-      'digital-service-marketing-seo/DigitalServiceMarketingSeo.html': 'digital-ca-marketing-seo/DigitalCaMarketingSeo.html',
-      'digital-service-api-integration/DigitalServiceApiIntegration.html': 'digital-ca-api-integration/DigitalCaApiIntegration.html',
-      'digital-service-it-consulting/DigitalServiceItConsulting.html': 'digital-ca-it-consulting/DigitalCaItConsulting.html'
+      'digital-service-software/DigitalServiceSoftware': 'digital-ca-software/DigitalCaSoftware',
+      'digital-service-mobile/DigitalServiceMobile': 'digital-ca-mobile/DigitalCaMobile',
+      'digital-service-web-ux/DigitalServiceWebUx': 'digital-ca-web-ux/DigitalCaWebUx',
+      'digital-service-marketing-seo/DigitalServiceMarketingSeo': 'digital-ca-marketing-seo/DigitalCaMarketingSeo',
+      'digital-service-api-integration/DigitalServiceApiIntegration': 'digital-ca-api-integration/DigitalCaApiIntegration',
+      'digital-service-it-consulting/DigitalServiceItConsulting': 'digital-ca-it-consulting/DigitalCaItConsulting'
     },
     fr: {
-      'digital-service-software/DigitalServiceSoftware.html': 'digital-fr-software/DigitalFrSoftware.html',
-      'digital-service-mobile/DigitalServiceMobile.html': 'digital-fr-mobile/DigitalFrMobile.html',
-      'digital-service-web-ux/DigitalServiceWebUx.html': 'digital-fr-web-ux/DigitalFrWebUx.html',
-      'digital-service-marketing-seo/DigitalServiceMarketingSeo.html': 'digital-fr-marketing-seo/DigitalFrMarketingSeo.html',
-      'digital-service-api-integration/DigitalServiceApiIntegration.html': 'digital-fr-api-integration/DigitalFrApiIntegration.html',
-      'digital-service-it-consulting/DigitalServiceItConsulting.html': 'digital-fr-it-consulting/DigitalFrItConsulting.html'
+      'digital-service-software/DigitalServiceSoftware': 'digital-fr-software/DigitalFrSoftware',
+      'digital-service-mobile/DigitalServiceMobile': 'digital-fr-mobile/DigitalFrMobile',
+      'digital-service-web-ux/DigitalServiceWebUx': 'digital-fr-web-ux/DigitalFrWebUx',
+      'digital-service-marketing-seo/DigitalServiceMarketingSeo': 'digital-fr-marketing-seo/DigitalFrMarketingSeo',
+      'digital-service-api-integration/DigitalServiceApiIntegration': 'digital-fr-api-integration/DigitalFrApiIntegration',
+      'digital-service-it-consulting/DigitalServiceItConsulting': 'digital-fr-it-consulting/DigitalFrItConsulting'
     },
     ch: {
-      'digital-service-software/DigitalServiceSoftware.html': 'digital-ch-software/DigitalChSoftware.html',
-      'digital-service-mobile/DigitalServiceMobile.html': 'digital-ch-mobile/DigitalChMobile.html',
-      'digital-service-web-ux/DigitalServiceWebUx.html': 'digital-ch-web-ux/DigitalChWebUx.html',
-      'digital-service-marketing-seo/DigitalServiceMarketingSeo.html': 'digital-ch-marketing-seo/DigitalChMarketingSeo.html',
-      'digital-service-api-integration/DigitalServiceApiIntegration.html': 'digital-ch-api-integration/DigitalChApiIntegration.html',
-      'digital-service-it-consulting/DigitalServiceItConsulting.html': 'digital-ch-it-consulting/DigitalChItConsulting.html'
+      'digital-service-software/DigitalServiceSoftware': 'digital-ch-software/DigitalChSoftware',
+      'digital-service-mobile/DigitalServiceMobile': 'digital-ch-mobile/DigitalChMobile',
+      'digital-service-web-ux/DigitalServiceWebUx': 'digital-ch-web-ux/DigitalChWebUx',
+      'digital-service-marketing-seo/DigitalServiceMarketingSeo': 'digital-ch-marketing-seo/DigitalChMarketingSeo',
+      'digital-service-api-integration/DigitalServiceApiIntegration': 'digital-ch-api-integration/DigitalChApiIntegration',
+      'digital-service-it-consulting/DigitalServiceItConsulting': 'digital-ch-it-consulting/DigitalChItConsulting'
     },
     us: {
-      'digital-service-software/DigitalServiceSoftware.html': 'digital-us-software/DigitalUsSoftware.html',
-      'digital-service-mobile/DigitalServiceMobile.html': 'digital-us-mobile/DigitalUsMobile.html',
-      'digital-service-web-ux/DigitalServiceWebUx.html': 'digital-us-web-ux/DigitalUsWebUx.html',
-      'digital-service-marketing-seo/DigitalServiceMarketingSeo.html': 'digital-us-marketing-seo/DigitalUsMarketingSeo.html',
-      'digital-service-api-integration/DigitalServiceApiIntegration.html': 'digital-us-api-integration/DigitalUsApiIntegration.html',
-      'digital-service-it-consulting/DigitalServiceItConsulting.html': 'digital-us-it-consulting/DigitalUsItConsulting.html'
+      'digital-service-software/DigitalServiceSoftware': 'digital-us-software/DigitalUsSoftware',
+      'digital-service-mobile/DigitalServiceMobile': 'digital-us-mobile/DigitalUsMobile',
+      'digital-service-web-ux/DigitalServiceWebUx': 'digital-us-web-ux/DigitalUsWebUx',
+      'digital-service-marketing-seo/DigitalServiceMarketingSeo': 'digital-us-marketing-seo/DigitalUsMarketingSeo',
+      'digital-service-api-integration/DigitalServiceApiIntegration': 'digital-us-api-integration/DigitalUsApiIntegration',
+      'digital-service-it-consulting/DigitalServiceItConsulting': 'digital-us-it-consulting/DigitalUsItConsulting'
     }
   };
 
@@ -111,11 +111,11 @@
       if (a.closest('footer') && (txt === 'Canada' || txt === 'France' || txt === 'Switzerland' || txt === 'Suisse' || txt === 'USA')) {
         return;
       }
-      if (href === '../canada-home/CanadaHome.html') {
+      if (href === '../canada-home/CanadaHome') {
         a.setAttribute('href', targetHome);
-      } else if (href === '../canada-home/CanadaHome.html#services') {
+      } else if (href === '../canada-home/CanadaHome#services') {
         a.setAttribute('href', targetDigitalHub);
-      } else if (href === '../service-eor/ServiceEor.html') {
+      } else if (href === '../service-eor/ServiceEor') {
         a.setAttribute('href', targetEor);
       } else {
         Object.keys(dMap).forEach(function (gen) {

@@ -6,7 +6,7 @@ window.NAVHYN_USE_CASES = [
     category: "UI/UX · Integration",
     title: "Custom Frontend UI Integrated with Existing Client Software",
     summary: "Replaced a rigid day-to-day interface with a requirement-driven frontend UI connected directly to the client's existing software.",
-    url: "./UseCaseCustomUiIntegration.html",
+    url: "./UseCaseCustomUiIntegration",
     ctaLabel: "Read Use Case"
   }
 ];

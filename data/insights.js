@@ -8,7 +8,7 @@ window.NAVHYN_INSIGHTS = [
     summary: "How growing Canadian businesses structure monthly bookkeeping and cross-border vendor invoicing ahead of year-end.",
     image: "../../images/blog_tax_compliance.jpg",
     imageAlt: "Financial ledger and executive desk representing Canadian SMB tax compliance",
-    url: "../insights-article-tax/InsightsArticleTax.html",
+    url: "../insights-article-tax/InsightsArticleTax",
     ctaLabel: "Read Article"
   },
   {
@@ -20,7 +20,7 @@ window.NAVHYN_INSIGHTS = [
     summary: "A practical cost and compliance comparison for companies scaling from 3 to 25+ engineers in India.",
     image: "../../images/service_eor_team.jpg",
     imageAlt: "International engineering team collaborating in a managed office",
-    url: "../insights-article/InsightsArticle.html",
+    url: "../insights-article/InsightsArticle",
     ctaLabel: "Read Article"
   },
   {
@@ -32,7 +32,7 @@ window.NAVHYN_INSIGHTS = [
     summary: "Comprendre la protection de la propriété intellectuelle, la conformité RGPD/LPD et la facturation mensuelle consolidée.",
     image: "../../images/country_paris_office.jpg",
     imageAlt: "Parisian business district representing French EOR expansion",
-    url: "../insights-article-fr-ch/InsightsArticleFrCh.html",
+    url: "../insights-article-fr-ch/InsightsArticleFrCh",
     ctaLabel: "Lire l'article"
   }
 ];
